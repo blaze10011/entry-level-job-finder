@@ -678,7 +678,7 @@ SENIOR_EXTRA = re.compile(r"\b(s[eê]nior|s[eé]nior|pleno|plena|avp|iii|iv|team
                           r"|directeur\w*|directrice|direttore|direktor|financial controller)\b|\bhead\b|\bleader\b|\b(?:engineer|developer|sde)[ -]?[3-9]\b|\|\s*mid\s*\|", re.I)
 JUNIOR_RX = re.compile(r"\b(j[uú]nior|jr|trainee|graduate|intern|apprentice|academy|early careers?)\b", re.I)
 # Jobs that need a licence or years behind them whatever the advert says
-HARD_SENIOR = re.compile(r"\b(rvp|managing consultant|gesch[aä]ftsf[uü]hrer\w*|(?:standort|team|filial|abteilungs)leitung|\w{3,}leiter(?:in|:in|\*in)?|regional head"
+HARD_SENIOR = re.compile(r"\b(rvp|princ|managing consultant|gesch[aä]ftsf[uü]hrer\w*|(?:standort|team|filial|abteilungs)leitung|\w{3,}leiter(?:in|:in|\*in)?|regional head"
                          r"|money laundering reporting officer|mlro|data protection officer|information security officer"
                          r"|physician|psychiatrist|\w*psychologist|(?:mental health|licensed|marriage|family)\b.{0,30}\btherapist|lcsw|lmft|nurse practitioner"
                          r"|dentist|pharmacist|veterinarian|surgeon|optometrist|\w*clinician)\b|\b(?:analyst|security)\W+3$", re.I)
@@ -770,7 +770,7 @@ def asked_years(desc):
 
 
 def clean_title(r):
-    return re.sub(r"\s+", " ", r["title"] or "").strip()
+    return re.sub(r"\s+", " ", html.unescape(r["title"] or "")).strip()
 
 
 def title_ok(r):
@@ -856,7 +856,7 @@ def build(r, skills):
         countries = [country_from_text(desc)]
     return {
         "id": r["source"] + ":" + r["job_id"],
-        "company": re.sub(r"\s+", " ", r["company"] or "").strip(), "title": title,
+        "company": re.sub(r"\s+", " ", html.unescape(r["company"] or "")).strip(), "title": title,
         "location": r["location"] or "Not stated",
         "url": r["url"], "posted": r["posted"],
         "countries": countries,

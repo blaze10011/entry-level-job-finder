@@ -12,6 +12,7 @@ so the page ranks them the same way.
 Add a source by writing one function with the same signature and listing it
 in SOURCES at the bottom.
 """
+import html
 import os
 import re
 import sys
@@ -274,6 +275,16 @@ def _clean_loc(loc):
     return re.sub(r"\s+", " ", loc).strip(" ,;-") or "Worldwide"
 
 
+WORLD_TEXT = re.compile(r"\b(?:work from anywhere|anywhere in the world|worldwide|any (?:country|location)|no location restrictions?|all time ?zones|globally remote)\b", re.I)
+
+
+def _unsaid_loc(loc, text):
+    """Remote OK often gives no place. That is not the same as "anywhere": the advert has to say so."""
+    if (loc or "").strip():
+        return _clean_loc(loc)
+    return "Worldwide" if WORLD_TEXT.search(text) else ""
+
+
 def _iso(v):
     if v in (None, ""):
         return None
@@ -388,8 +399,9 @@ def _from_jobicy(role, countries=()):
 def _from_remoteok(role, countries=()):
     d = _board_json("https://remoteok.com/api")
     for j in d[1:] if isinstance(d, list) else []:
-        yield _crawl._rec(j.get("company"), j.get("position"), _clean_loc(j.get("location")), j.get("url"),
-                          _iso(j.get("date")), W._strip_html(j.get("description", "")), "remoteok", j.get("id"),
+        text = W._strip_html(html.unescape(j.get("description") or ""))
+        yield _crawl._rec(j.get("company"), j.get("position"), _unsaid_loc(j.get("location"), text), j.get("url"),
+                          _iso(j.get("date")), text, "remoteok", j.get("id"),
                           mode="remote") | {"salary": _salary(j.get("salary_min"), j.get("salary_max"), "USD", "annual")}, "Remote OK"
 
 

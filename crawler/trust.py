@@ -21,7 +21,7 @@ Pampered Chef|Shaklee|USANA|Melaleuca|Forever Living|Forever Living Products|Jui
 4Life|DXN|QNET|Vestige|Vestige Marketing|Modicare|Mi Lifestyle|Oriflame|Utility Warehouse|ACN|Ambit Energy|LegalShield
 Team National|World Financial Group|Primerica|PHP Agency|Family First Life|Symmetry Financial Group|Equis Financial
 American Income Life|Vector Marketing|Cutco|Appco|Credico|Smart Circle|Cydcor|IM Mastery Academy|Stella & Dot|Jeunesse|Plexus|It Works
-Tower Trophies|Siegen HR Solutions, Inc.|RISENLEAD Coaching Academy|Millennial Assistants, LLC.|Pranam Recruiters
+Hillside Assets Limited|Noventra Group Europe|Tower Trophies|Siegen HR Solutions, Inc.|RISENLEAD Coaching Academy|Millennial Assistants, LLC.|Pranam Recruiters
 """.replace("\n", "|").split("|") if n.strip()}
 
 DENIAL = re.compile(r"\b(never|not|cannot|\w*n[’']t|no|without|neither|beware|avoid|warning|scams?|scammers?|fraud\w*|fake|phishing|impersonat\w+|legitimate|report (?:it|any))\b", re.I)
@@ -41,6 +41,8 @@ RULES = [(why, re.compile(rx, re.I)) for why, rx in [
                               r"|\bt\.me/\w+|\bwa\.me/\d+"),
     ("too good to be true", r"\bbe your own boss\b|\bget rich quick\b|\bwork from your phone\b"
                             r"|\bearn (?:up to )?[$£€₹]\s?[\d,]+\+?\s*(?:a|per|every|/)\s*day\b|\b(?:like|liking) (?:and subscribe|youtube videos)\b|\bsimple online tasks\b|\bquick cash\b"),
+    ("trading with no experience", r"\b(?:no (?:prior |previous )?(?:\w+ )?experience (?:is )?(?:required|needed|necessary)|full training|training and guidance are provided|from scratch)\b[\s\S]{0,1500}\b(?:digital assets?|crypto\w*|forex|trading (?:process|platform|signal|solution)\w*|price charts?)\b"
+                                   r"|\b(?:digital assets?|crypto\w*|forex|data-driven trading)\b[\s\S]{0,1500}\b(?:no (?:prior |previous )?(?:\w+ )?experience (?:is )?(?:required|needed|necessary)|full training)\b"),
     ("asks for a private email", r"\b(?:send|email|mail|forward|submit)\b.{0,60}\b[\w.+-]+@(?:gmail|yahoo|hotmail|outlook|proton|protonmail|aol)\.(?:com|co\.uk|co\.in|me|in)\b"),
 ]]
 
@@ -61,7 +63,7 @@ def _said(rx, text):
 
 # Fine from an employer's own careers feed (Auto1 really does take applicants over WhatsApp), but on an
 # open job board, where anyone can post, these are how a fake recruiter works.
-OPEN_BOARD_ONLY = {"hires over a chat app", "asks for a private email"}
+OPEN_BOARD_ONLY = {"hires over a chat app", "asks for a private email", "trading with no experience"}
 
 
 def problem(company, title, text="", open_board=False):

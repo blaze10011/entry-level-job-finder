@@ -2,7 +2,7 @@
 const fs = require('fs'), path = require('path');
 const lines = fs.readFileSync(path.join(__dirname, '../site/index.html'), 'utf8').split('\n');
 const from = lines.findIndex(x => x.startsWith('const $ =')), to = lines.findIndex(x => x.includes('new since the last visit, and hidden jobs'));
-const page = new Function('localStorage', 'document', lines.slice(from, to).join('\n') + '\nreturn {prof, prefs, scoreJob, cleanLoc, placeText, jobKey, notEnglish, payText, estimateYears};')({getItem: () => null, setItem(){}, removeItem(){}}, {documentElement: {dataset: {}}});
+const page = new Function('localStorage', 'document', lines.slice(from, to).join('\n') + '\nreturn {prof, prefs, scoreJob, cleanLoc, placeText, jobKey, notEnglish, payText, estimateYears, cleanName};')({getItem: () => null, setItem(){}, removeItem(){}}, {documentElement: {dataset: {}}});
 
 let bad = 0, n = 0;
 const is = (what, got, want) => { n++; if (got !== want){ bad++; console.log(`WRONG  ${what}: got ${JSON.stringify(got)}, wanted ${JSON.stringify(want)}`) } };
@@ -20,6 +20,8 @@ for (const [loc, countries, want] of [
   ['DE Bamberg 220|Bürgermeister 1|96050|Bamberg|Germany|Bavaria', ['Germany'], 'Bamberg'], ['SG - Singapore', ['Singapore'], 'Singapore'], ['Gera, TH, DE', ['Germany'], 'Gera, TH'],
   ['Wilmington, DE', ['United States'], 'Wilmington, DE'], ['Toronto, Ontario, Canada', ['Canada'], 'Toronto, ON'], ['San Francisco, CA', ['United States'], 'San Francisco, CA'], ['New York, New York, United States', ['United States'], 'New York, NY'],
   ['US-OH-Toledo', ['United States'], 'Toledo, OH'], ['Remote - US', ['United States'], 'United States'], ['Stratford-upon-Avon, England, GB', ['United Kingdom'], 'Stratford-upon-Avon, England'], ['', [], 'Not stated']]) is(`place "${loc}"`, page.cleanLoc(job('x', loc, countries)).short, want);
+for (const [n, want] of [['ABM UK', 'ABM UK'], ['HILLSIDE FOODS LTD', 'Hillside Foods Ltd'], ['NCC', 'NCC']]) is(`company ${n}`, page.cleanName(n), want);
+for (const [role, title, want] of [['law', 'Legal Assistant', true], ['finance', 'Junior Financial Analyst', true], ['warehouse', 'Junior Storeperson', true], ['writer', 'Graduate Copywriter', true], ['new grad', 'Talent and Early Careers Partner', false], ['nurse', 'Data Analyst', false]]) is(`"${role}" finds "${title}"`, finds(role, title), want);
 for (const [what, text, want] of [
   ['a degree is not work', 'Education\nBSc Statistics\nSep 2021 - Jun 2025', 0], ['a job is', 'Education\nBSc, 2021 - 2024\nExperience\nAnalyst, Acme\nJan 2024 - Jan 2025', 1],
   ['degree named on the line', 'Analyst, Acme, Jan 2024 - Jan 2025\nUniversity of Leeds 2020 - 2023', 1], ['stated in words', '1 year of experience as an analyst intern', 1], ['nothing said', 'Skills: SQL', 0]]) is(`years: ${what}`, page.estimateYears(text), want);

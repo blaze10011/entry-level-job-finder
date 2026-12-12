@@ -1,4 +1,5 @@
 """Reads Job Bank (Canada) search results."""
+import html
 import re
 from datetime import datetime
 
@@ -13,7 +14,7 @@ HOST = 'https://www.jobbank.gc.ca'
 
 
 def _clean(s):
-    return re.sub('\\s+', ' ', re.sub('<[^>]+>', ' ', s or '')).strip()
+    return re.sub('\\s+', ' ', html.unescape(re.sub('<[^>]+>', ' ', s or ''))).strip()
 
 
 def _parse_date(s):

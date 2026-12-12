@@ -264,7 +264,7 @@ select{width:auto}
 .pager .btn[disabled]{opacity:.4;cursor:default}
 .empty{padding:44px 20px;text-align:center;color:var(--mute);white-space:normal}
 .empty b{display:block;color:var(--ink);font:600 18px "Space Grotesk",sans-serif;margin-bottom:6px}
-.empty .btn{margin-top:14px}
+.empty .btn{margin:10px 2px 0}.rt td.empty{white-space:normal}.empty .linkbtn{white-space:normal;text-align:center}
 .skel td{padding:14px 12px}
 .skel i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--soft) 20%,var(--line) 50%,var(--soft) 80%);background-size:200% 100%;animation:sh 1.1s infinite linear}
 @keyframes sh{to{background-position:-200% 0}}
@@ -467,7 +467,7 @@ footer a{color:var(--ink);font-weight:500;display:inline-flex;align-items:center
       <label class="tg"><input type="checkbox" id="onlyRoles" checked> Only my roles</label>
       <label class="tg"><input type="checkbox" id="hideAg"> Hide agencies</label>
       <label class="tg"><input type="checkbox" id="hideFr"> Hide other languages</label>
-      <label class="tg">Experience <select id="expMax" aria-label="Maximum experience asked"><option value="3">Up to 3 years</option><option value="2">Up to 2 years</option><option value="1">Up to 1 year</option><option value="0">None required</option></select></label>
+      <label class="tg">Experience <select id="expMax" aria-label="Maximum experience asked"><option value="3">Up to 3 years</option><option value="2">Up to 2 years</option><option value="1">Up to 1 year</option><option value="0">No years asked</option></select></label>
       <label class="tg">Posted <select id="posted" aria-label="When it was posted"><option value="30">Last 30 days</option><option value="14">Last 14 days</option><option value="7">Last 7 days</option><option value="3">Last 3 days</option><option value="1">Since yesterday</option></select></label>
       <label class="tg sortbox">Sort by <select id="sortSel" aria-label="Sort results"><option value="fit">Best match</option><option value="posted">Newest</option><option value="pay">Highest pay</option><option value="role">Job title</option><option value="loc">Location</option></select></label>
       <label class="tg" id="newWrap" hidden><input type="checkbox" id="onlyNew"><span>New since your last visit (<span id="newN">0</span>)</span></label>
@@ -574,9 +574,15 @@ function titleOf(t){
 const SYN = {developer: ['engineer', 'programmer', 'dev'], engineer: ['developer', 'programmer'], programmer: ['developer', 'engineer'],
   support: ['service', 'care', 'helpdesk'], service: ['support', 'care'], representative: ['rep', 'specialist', 'associate', 'agent', 'advisor'],
   specialist: ['representative', 'associate', 'advisor'], coordinator: ['assistant', 'administrator', 'associate'], assistant: ['coordinator', 'administrator'],
-  analyst: ['analytics'], recruiter: ['recruiting', 'talent', 'sourcer'], hr: ['people'], it: ['technical', 'tech', 'desktop', 'helpdesk'], qa: ['quality', 'test', 'tester'], tester: ['qa', 'quality']};
+  analyst: ['analytics'], recruiter: ['recruiting', 'talent', 'sourcer'], hr: ['people'], it: ['technical', 'tech', 'desktop', 'helpdesk'], qa: ['quality', 'test', 'tester'], tester: ['qa', 'quality'],
+  law: ['legal', 'paralegal', 'lawyer', 'solicitor'], legal: ['law', 'paralegal', 'lawyer', 'solicitor'], lawyer: ['legal', 'solicitor', 'paralegal'],
+  finance: ['financial', 'accounting', 'accountant'], financial: ['finance'], accounting: ['accountant', 'accounts', 'bookkeeper'], accountant: ['accounting', 'accounts', 'bookkeeper'], bookkeeper: ['bookkeeping', 'accounting'],
+  engineering: ['engineer'], consulting: ['consultant', 'consultancy'], admin: ['administrator', 'administrative', 'administration'], administrator: ['administrative', 'admin', 'administration'],
+  design: ['designer'], designer: ['design'], writer: ['copywriter', 'writing', 'editor'], writing: ['writer', 'copywriter'], teacher: ['tutor', 'teaching', 'lecturer', 'educator'], tutor: ['teacher'], teaching: ['teacher', 'tutor'],
+  warehouse: ['storeperson', 'stockroom', 'picker', 'fulfillment', 'fulfilment'], retail: ['store', 'shop'], cashier: ['checkout'], nurse: ['nursing'], nursing: ['nurse'], cleaner: ['cleaning'], cleaning: ['cleaner'],
+  chef: ['cook', 'kitchen'], cook: ['chef', 'kitchen'], driver: ['courier', 'driving'], courier: ['driver'], hospitality: ['hotel', 'restaurant', 'housekeeping', 'barista'], marketing: ['seo', 'brand']};
 // Titles written for graduates (strong signal) and early-level titles like "Analyst I" or "Associate" (weaker signal).
-const GRAD = /\b(new grad(uate)?s?|(?<!post[- ])graduate|entry[- ]level|junior|jr\.?|trainee|early careers?|campus|mlodsz\w+|berufseinsteiger\w*|recien (graduad|titulad)\w+)\b/i;
+const GRAD = /\b(new grad(uate)?s?|(?<!post[- ])graduate|entry[- ]level|junior|jr\.?|trainee|early careers?(?! (?:partner|recruit|manager|lead|team|talent))|campus|mlodsz\w+|berufseinsteiger\w*|recien (graduad|titulad)\w+)\b/i;
 const INTERN = /\b(intern(ship)?s?|co-?op|apprentic\w*|apprenti|working student|werkstudent\w*|studentische\w*|student(?= job| assistant| worker|$)|praktik\w+|stagiaire?s?|alternan\w+|estagi\w+|becari\w+|practicas|tirocin\w+|azubi\w*|ausbildung\w*|duales|off-cycle)\b|^stage\b/i;
 const EARLY = /\b(associate|(analyst|engineer|developer|specialist|representative|coordinator|technician|accountant|consultant|scientist|designer|administrator|advisor) (i|1))\b/i;
 const isGradRole = r => /^(new grads?|(new )?graduates?|graduate (program(me)?s?|schemes?|jobs?)|entry[- ]level|early careers?|junior|trainee)$/i.test(r.trim()), isInternRole = r => /^(internships?|interns?|co-?ops?|apprentice(ship)?s?|working student|werkstudent|praktikum|stage|traineeship)$/i.test(r.trim());
@@ -746,7 +752,7 @@ function notEnglish(j){
   return x;
 }
 const VISA = /\b(F-?1|OPT|CPT|H-?1B)\b/;   // adverts aimed at people holding a US visa
-const TOO_BROAD = new Set(['representative', 'specialist', 'manager', 'officer', 'executive', 'agent', 'advisor', 'sales', 'service', 'success']);
+const TOO_BROAD = new Set(['representative', 'specialist', 'manager', 'officer', 'executive', 'agent', 'advisor', 'sales', 'service', 'success', 'time', 'work', 'job', 'jobs']);
 const CODERS = new Set(['developer', 'engineer', 'programmer']);
 const ROLEW = new Map();
 function roleOf(r){
@@ -843,7 +849,7 @@ function trackPanel(j){
 const titleCase = t => t.toLowerCase().replace(/(^|[\s\-/(&])([a-zà-ÿ])/g, (m, a, c) => a + c.toUpperCase()).replace(/\b(Of|And|The|For|In|At|De|Du|La)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
 function cleanName(n){
   n = (n || 'Employer').replace(/\s+/g, ' ').trim();
-  return (n === n.toUpperCase() && n.length > 4) || (n === n.toLowerCase() && n.length > 3) ? titleCase(n) : n;
+  return (n === n.toUpperCase() && n.length > 4) || (n === n.toLowerCase() && n.length > 3) ? titleCase(n).split(' ').map((x, i) => n === n.toUpperCase() && /^[A-Z]{2,3}$/.test(n.split(' ')[i] || '') && !/^(AND|THE|FOR|OF|AT|ON|IN|LTD|INC|CO)$/.test(n.split(' ')[i]) ? n.split(' ')[i] : x).join(' ') : n;
 }
 function cleanTitle(t){
   t = (t || '').replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '').replace(/\s+/g, ' ').replace(/\s*\((?:\d{3,}|R[-_]?\d{4,}|Req[^)]*)\)\s*/gi, ' ').replace(/\s+-\s*$/, '').replace(/^(?:JR|REQ|R)[-_ ]?\d{4,}\s*[:|–-]?\s*/i, '').replace(/\s*[|–-]\s*(?:JR|REQ|R)[-_ ]?\d{4,}$/i, '').trim();
@@ -1061,12 +1067,76 @@ function rank(){
   const inBoard = act && act.closest('#board'), focusId = inBoard && (act.closest('tr')?.dataset.id || act.closest('tr')?.dataset.for);
   const focusSel = !focusId ? '' : act.matches('.mk') ? `.mk[data-id="${CSS.escape(focusId)}"]` : act.matches('.trk summary') ? `.trk[data-id="${CSS.escape(focusId)}"] summary` : act.matches('tr.row .sv') ? `.sv[data-id="${CSS.escape(focusId)}"]` : act.matches('tr.row .dt') ? `tr.row[data-id="${CSS.escape(focusId)}"] .dt` : '';
   $('board').innerHTML = slice.length ? slice.map((x, i) => rowHTML(x, from + i + 1)).join('')
-    : `<tr><td colspan="13" class="empty"><b>${missing ? esc(missing) : 'No jobs match your roles yet'}</b>${missing ? '' : others ? `${others} other entry-level ${others === 1 ? 'job matches' : 'jobs match'} your countries and work style.<br><button class="btn" type="button" id="showAll">Show all ${others}</button>` : 'Try another role, or pick more countries or work styles.'}</td></tr>`;
+    : `<tr><td colspan="13" class="empty">${missing ? `<b>${esc(missing)}</b>` : !prof.roles.length || showHidden ? '<b>No jobs here</b>Add a role, or pick more countries or work styles.' : emptyHelp(others)}</td></tr>`;
   openTrk.forEach(id => { const t = document.querySelector(`#board .trk[data-id="${CSS.escape(id)}"]`); if (t) t.open = true });
   if (focusSel) focusVisible('#board ' + focusSel);
   $('pager').innerHTML = pages > 1 ? `<span>Page ${page + 1} of ${pages}</span><span style="display:flex;gap:6px"><button class="btn" type="button" data-pg="-1"${page ? '' : ' disabled'}>← Previous</button><button class="btn" type="button" data-pg="1"${page < pages - 1 ? '' : ' disabled'}>Next →</button></span>` : '';
   const names = (arr, all) => arr.length === all.length ? 'any style' : arr.map(v => (all.find(x => x[0] === v) || [v, v])[1]).join(', ');
   $('sumText').textContent = `${prof.roles.join(', ') || 'Any role'} · ${prefs.countries.map(c => CNAME[c] || c).join(', ')} · ${names(prefs.modes, MODES)}`;
+}
+/* ---------- when a search finds nothing ---------- */
+// How far apart two words are, counting two swapped letters as one slip.
+function slips(a, b, max){
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let p2 = [], p = Array.from({length: b.length + 1}, (_, i) => i);
+  for (let i = 1; i <= a.length; i++){
+    const c = [i];
+    for (let k = 1; k <= b.length; k++){
+      c[k] = Math.min(p[k] + 1, c[k - 1] + 1, p[k - 1] + (a[i - 1] === b[k - 1] ? 0 : 1));
+      if (i > 1 && k > 1 && a[i - 1] === b[k - 2] && a[i - 2] === b[k - 1]) c[k] = Math.min(c[k], p2[k - 2] + 1);
+    }
+    p2 = p; p = c;
+  }
+  return p[b.length];
+}
+let WORDS = null, WORDS_FOR = null;
+function wordList(){   // every word in a role we know or in a job title, with how often it comes up
+  if (WORDS && WORDS_FOR === JOBS) return WORDS;
+  WORDS = new Map(); WORDS_FOR = JOBS;
+  for (const r of [...SUGGEST, ...ROLES, ...MORE_ROLES]) for (const x of r.split(' ')) WORDS.set(x, (WORDS.get(x) || 0) + 20);
+  for (const j of JOBS) for (const x of titleOf(j.title).set) if (x.length > 3) WORDS.set(x, (WORDS.get(x) || 0) + 1);
+  return WORDS;
+}
+// "acountant" -> "accountant"; '' when the spelling looks right or nothing is close
+function respell(role){
+  const all = wordList(); let changed = false;
+  const out = fold(role).split(/\s+/).map(x => {
+    if (x.length < 4 || all.has(x) || all.has(x + 's') || all.has(x.replace(/s$/, '')) || /[^a-z]/.test(x)) return x;
+    const max = x.length > 6 ? 2 : 1; let best = '', score = 0;
+    for (const [y, n] of all){ if (n < 3) continue; const d = slips(x, y, max); if (d > max) continue; const v = (max + 1 - d) * 1000 + Math.min(n, 400) + (x[0] === y[0] ? 300 : 0); if (v > score){ score = v; best = y } }
+    if (best) changed = true;
+    return best || x;
+  }).join(' ');
+  return changed ? out : '';
+}
+// The same roles in countries that were not ticked: [["Canada", 12], ...]
+function elsewhere(){
+  const n = new Map();
+  for (const j of oneEach(JOBS.filter(j => prefs.types.includes(j.type) && prefs.modes.includes(j.mode) && !inCountries(j))))
+    if (scoreJob(j).roleHit) for (const c of j.countries) if (c !== 'Not stated') n.set(c, (n.get(c) || 0) + 1);
+  return [...n].sort((a, b) => b[1] - a[1]).slice(0, 4);
+}
+function emptyHelp(others){
+  const bits = [], filters = $('q').value.trim() || +$('expMax').value < 3 || +$('posted').value < 30 || $('hideFr').checked || $('hideAg').checked;
+  if (filters) return `<b>No jobs match your filters</b>Clear them to see everything for this search.<br><button class="btn" type="button" data-help="clear">Clear filters</button>`;
+  for (const r of prof.roles){ const x = respell(r); if (x) bits.push(`<button class="btn" type="button" data-help="spell" data-from="${esc(r)}" data-to="${esc(x)}">Search “${esc(x)}”</button>`) }
+  if (bits.length) return `<b>No jobs found for “${esc(prof.roles.join(', '))}”</b>Did you mean this?<br>${bits.join(' ')}`;
+  for (const r of prof.roles){   // "kubernetes" is a skill, not a job title
+    const sk = SKILLS.find(([n, rx]) => fold(n) === fold(r) || (fold(r).length > 2 && !fold(r).includes(' ') && rx.test(r)));
+    const n = sk ? countUnique(JOBS.filter(j => passes(j) && j.skills.includes(sk[0]))) : 0;
+    if (n) return `<b>No jobs called “${esc(r)}”</b>But ${n} ${n === 1 ? 'job asks' : 'jobs ask'} for it as a skill.<br><button class="btn" type="button" data-help="skill" data-s="${esc(sk[0])}">Show jobs asking for ${esc(sk[0])}</button>`;
+  }
+  const also = ALSO, far = elsewhere(); ALSO = also;   // oneEach keeps its groups for the table
+  return `<b>No ${esc(prof.roles.join(', '))} jobs here right now</b>${far.length ? `These countries have some:<br>${far.map(([c, n]) => `<button class="btn" type="button" data-help="country" data-c="${esc(c)}">${esc(CNAME[c] || c)} (${n})</button>`).join(' ')}` : 'Try a shorter or more common job title, such as “assistant” or “trainee”.'}`
+    + (others ? `<br><button class="linkbtn" type="button" id="showAll" style="margin-top:10px">Or show all ${others} entry-level ${others === 1 ? 'job' : 'jobs'} in the countries you picked</button>` : '');
+}
+function useHelp(b){
+  const k = b.dataset.help;
+  if (k === 'clear'){ $('q').value = ''; $('expMax').value = '3'; $('posted').value = '30'; $('hideFr').checked = $('hideAg').checked = false; page = 0; rank(); return }
+  if (k === 'skill'){ $('onlyRoles').checked = false; $('q').value = b.dataset.s; page = 0; rank(); return }
+  if (k === 'spell'){ prof.roles = [...new Set(prof.roles.map(r => r === b.dataset.from ? b.dataset.to : r))]; saveProf(); renderRoles() }
+  if (k === 'country'){ prefs.countries = [...new Set([...prefs.countries, b.dataset.c])]; prefs.auto = false; savePrefs(); renderPrefs() }
+  $('form').requestSubmit();
 }
 const refresh = () => { if (searched){ page = 0; if (API) stale = true; rank() } };
 // The search shows a job once even when an employer lists it twice, so counts must too.
@@ -1330,6 +1400,8 @@ $('rolebox').addEventListener('click', e => { if (!e.target.closest('button,li')
 let optAt = -1, optCounts = new Map(), optKey = '';
 function roleOptions(q){
   q = fold(q).trim(); if (q.length < 2) return [];
+  const fixed = q.length > 3 && JOBS.length ? respell(q) : '', near = fixed && fixed.length >= q.length - 2 ? fixed : '';
+  if (near && ![...SUGGEST, ...ROLES, ...MORE_ROLES].some(r => r.startsWith(q) || r.includes(' ' + q))) q = near;
   const list = [...new Set([...SUGGEST, ...ROLES, ...MORE_ROLES])].filter(r => !prof.roles.includes(r)).map(r => [r, r.startsWith(q) ? 0 : r.includes(' ' + q) ? 1 : 9]).filter(x => x[1] < 9);
   const key = JSON.stringify(prefs) + JOBS.length; if (key !== optKey){ optKey = key; optCounts = new Map() }
   const keep = prof.roles, pool = JOBS.length ? JOBS.filter(passes) : [];
@@ -1397,7 +1469,7 @@ $('form').addEventListener('submit', e => {
   window.scrollTo({top: 0, behavior: 'smooth'});
 });
 function showResults(){
-  searched = true; page = 0; showSimilar = showHidden = false; $('onlyNew').checked = false;
+  searched = true; page = 0; showSimilar = showHidden = false; $('onlyNew').checked = false; $('onlyRoles').checked = true; $('q').value = '';   // a new search starts without the last one's filter words
   if (innerWidth <= 900) $('fbox').open = false;
   document.body.classList.add('searched', 'wide'); document.body.classList.remove('editing');
   $('results').hidden = false; $('goBtn').textContent = 'Search again'; $('more').open = false; $('editBtn').textContent = 'Edit';
@@ -1438,6 +1510,7 @@ function toggleSaved(j){
 }
 const toggleRow = tr => { const id = tr.dataset.id; openRows.has(id) ? openRows.delete(id) : openRows.add(id); rank() };
 $('board').addEventListener('click', e => {
+  const help = e.target.closest('[data-help]'); if (help){ useHelp(help); return }
   if (e.target.id === 'showAll'){ $('onlyRoles').checked = false; rank(); return }
   const tr = e.target.closest('tr.row');
   if (tr && (e.target.closest('.dt') || (!e.target.closest('a,button,input,select,textarea') && !String(getSelection())))){ toggleRow(tr); return }

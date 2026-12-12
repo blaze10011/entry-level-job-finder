@@ -53,6 +53,16 @@ for title, want in [("Physician - Part Time", False), ("Nurse Practitioner", Fal
                     ("Standortleiter (m/f/d)", False), ("Don't see what you are looking for?", False), ("Early Careers Waitlist 2027", False)]:
     check(f"title kept {title!r}", bool(crawl.title_ok({"title": title, "company": "Acme"})), want)
 
+# adverts on open boards that sell trading, and places a board does not give
+import sources  # noqa: E402
+import trust    # noqa: E402
+bait = "No prior professional experience is required, training and guidance are provided. Observe and support trading processes on digital asset markets."
+check("trading bait on an open board", trust.problem("Acme", "Entry-Level Market Specialist", bait, open_board=True) != "", True)
+check("the same words from an employer's own feed", trust.problem("Acme", "Market Specialist", bait), "")
+check("a board that gives no place", sources._unsaid_loc("", "Join our team in sales."), "")
+check("an advert that says anywhere", sources._unsaid_loc("", "Work from anywhere, all time zones."), "Worldwide")
+check("company with an ampersand", sources.JB._clean("Windows &amp; Doors"), "Windows & Doors")
+
 # temporary, whatever the feed says
 for title, want in [("SEO Specialist - Alternance", "temporary"), ("Risk Apprentice - Edinburgh", "temporary"), ("Account Executive, Early Stage - DACH", "permanent"),
                     ("Contract Management Advisor", "permanent"), ("Administrator, Credit Data (Contract)", "temporary")]:
