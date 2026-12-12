@@ -1,0 +1,6050 @@
+{
+ "_comment": "Employers whose public job feeds are read. Each feed was checked when it was added.",
+ "employers": [
+  {
+   "company": "Cohere",
+   "ats": "ashby",
+   "slug": "cohere"
+  },
+  {
+   "company": "Wealthsimple",
+   "ats": "ashby",
+   "slug": "wealthsimple"
+  },
+  {
+   "company": "Jobber",
+   "ats": "ashby",
+   "slug": "jobber"
+  },
+  {
+   "company": "1Password",
+   "ats": "ashby",
+   "slug": "1password"
+  },
+  {
+   "company": "Float",
+   "ats": "ashby",
+   "slug": "float"
+  },
+  {
+   "company": "GitLab",
+   "ats": "greenhouse",
+   "slug": "gitlab"
+  },
+  {
+   "company": "Coinbase",
+   "ats": "greenhouse",
+   "slug": "coinbase"
+  },
+  {
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "slug": "stripe"
+  },
+  {
+   "company": "Dropbox",
+   "ats": "greenhouse",
+   "slug": "dropbox"
+  },
+  {
+   "company": "Faire",
+   "ats": "greenhouse",
+   "slug": "faire"
+  },
+  {
+   "company": "PostHog",
+   "ats": "ashby",
+   "slug": "posthog"
+  },
+  {
+   "company": "Replit",
+   "ats": "ashby",
+   "slug": "replit"
+  },
+  {
+   "company": "Ramp",
+   "ats": "ashby",
+   "slug": "ramp"
+  },
+  {
+   "company": "Vanta",
+   "ats": "ashby",
+   "slug": "vanta"
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "slug": "linear"
+  },
+  {
+   "company": "Notion",
+   "ats": "ashby",
+   "slug": "notion"
+  },
+  {
+   "company": "KEV Group",
+   "ats": "greenhouse",
+   "slug": "kevgroup"
+  },
+  {
+   "company": "KOHO",
+   "ats": "ashby",
+   "slug": "koho"
+  },
+  {
+   "company": "Trulioo",
+   "ats": "ashby",
+   "slug": "trulioo"
+  },
+  {
+   "company": "Benevity",
+   "ats": "ashby",
+   "slug": "benevity"
+  },
+  {
+   "company": "Hootsuite",
+   "ats": "greenhouse",
+   "slug": "hootsuite"
+  },
+  {
+   "company": "Thinkific",
+   "ats": "greenhouse",
+   "slug": "thinkific"
+  },
+  {
+   "company": "Fullscript",
+   "ats": "lever",
+   "slug": "fullscript"
+  },
+  {
+   "company": "Gusto",
+   "ats": "greenhouse",
+   "slug": "gusto"
+  },
+  {
+   "company": "Clearco",
+   "ats": "ashby",
+   "slug": "clearco"
+  },
+  {
+   "company": "Relay",
+   "ats": "ashby",
+   "slug": "relayfi"
+  },
+  {
+   "company": "PolicyMe",
+   "ats": "lever",
+   "slug": "policyme"
+  },
+  {
+   "company": "Venn",
+   "ats": "ashby",
+   "slug": "venn"
+  },
+  {
+   "company": "Procurify",
+   "ats": "ashby",
+   "slug": "procurify"
+  },
+  {
+   "company": "Coconut Software",
+   "ats": "greenhouse",
+   "slug": "coconutsoftware"
+  },
+  {
+   "company": "RBC",
+   "ats": "workday",
+   "slug": "rbc/wd3/RBCGLOBAL1"
+  },
+  {
+   "company": "RBC Early Talent",
+   "ats": "workday",
+   "slug": "rbc/wd3/RBCEARLYTALENT1"
+  },
+  {
+   "company": "TD Bank",
+   "ats": "workday",
+   "slug": "td/wd3/TD_Bank_Careers"
+  },
+  {
+   "company": "Manulife",
+   "ats": "workday",
+   "slug": "manulife/wd3/MFCJH_Jobs"
+  },
+  {
+   "company": "Sun Life",
+   "ats": "workday",
+   "slug": "sunlife/wd3/Experienced-Jobs"
+  },
+  {
+   "company": "Sun Life Campus",
+   "ats": "workday",
+   "slug": "sunlife/wd3/Campus"
+  },
+  {
+   "company": "Intact",
+   "ats": "workday",
+   "slug": "intactfc/wd3/intactfc"
+  },
+  {
+   "company": "Security Compass",
+   "ats": "greenhouse",
+   "slug": "securitycompass"
+  },
+  {
+   "company": "Shakepay",
+   "ats": "greenhouse",
+   "slug": "shakepay"
+  },
+  {
+   "company": "Eucalyptus",
+   "ats": "greenhouse",
+   "slug": "eucalyptus"
+  },
+  {
+   "company": "PointClickCare",
+   "ats": "lever",
+   "slug": "pointclickcare"
+  },
+  {
+   "company": "Workleap",
+   "ats": "greenhouse",
+   "slug": "workleap"
+  },
+  {
+   "company": "Neo Financial",
+   "ats": "ashby",
+   "slug": "neofinancial"
+  },
+  {
+   "company": "Later",
+   "ats": "greenhouse",
+   "slug": "later"
+  },
+  {
+   "company": "Rewind",
+   "ats": "ashby",
+   "slug": "rewind"
+  },
+  {
+   "company": "Jane",
+   "ats": "ashby",
+   "slug": "jane"
+  },
+  {
+   "company": "Quandri",
+   "ats": "lever",
+   "slug": "quandri"
+  },
+  {
+   "company": "CIBC",
+   "ats": "workday",
+   "slug": "cibc/wd3/search"
+  },
+  {
+   "company": "BMO",
+   "ats": "workday",
+   "slug": "bmo/wd3/External"
+  },
+  {
+   "company": "Aviva Canada",
+   "ats": "workday",
+   "slug": "aviva/wd1/External"
+  },
+  {
+   "company": "Thomson Reuters",
+   "ats": "workday",
+   "slug": "thomsonreuters/wd5/External_Career_Site"
+  },
+  {
+   "company": "Cenovus",
+   "ats": "workday",
+   "slug": "cenovus/wd3/Careers"
+  },
+  {
+   "company": "Finning",
+   "ats": "workday",
+   "slug": "finning/wd3/External"
+  },
+  {
+   "company": "TELUS International",
+   "ats": "workday",
+   "slug": "telusinternational/wd3/External"
+  },
+  {
+   "company": "Financeit",
+   "ats": "workable",
+   "slug": "financeit"
+  },
+  {
+   "company": "Nuvei",
+   "ats": "workable",
+   "slug": "nuvei"
+  },
+  {
+   "company": "BioRender",
+   "ats": "lever",
+   "slug": "biorender"
+  },
+  {
+   "company": "Desjardins",
+   "ats": "workday",
+   "slug": "desjardins/wd10/Desjardins"
+  },
+  {
+   "company": "OTPP",
+   "ats": "workday",
+   "slug": "otppb/wd3/OntarioTeachers_Careers"
+  },
+  {
+   "company": "Interac",
+   "ats": "workday",
+   "slug": "interac/wd3/Interac"
+  },
+  {
+   "company": "Moneris",
+   "ats": "workday",
+   "slug": "moneris/wd3/Moneris"
+  },
+  {
+   "company": "Enbridge",
+   "ats": "workday",
+   "slug": "enbridge/wd3/enbridge_careers"
+  },
+  {
+   "company": "Export Development Canada",
+   "ats": "workable",
+   "slug": "export-development-canada"
+  },
+  {
+   "company": "EQ Bank",
+   "ats": "lever",
+   "slug": "eqbank"
+  },
+  {
+   "company": "Docebo",
+   "ats": "ashby",
+   "slug": "docebo"
+  },
+  {
+   "company": "Quantexa",
+   "ats": "ashby",
+   "slug": "quantexa"
+  },
+  {
+   "company": "Elliptic",
+   "ats": "ashby",
+   "slug": "elliptic"
+  },
+  {
+   "company": "Sardine",
+   "ats": "ashby",
+   "slug": "sardine"
+  },
+  {
+   "company": "Persona",
+   "ats": "ashby",
+   "slug": "persona"
+  },
+  {
+   "company": "Sift",
+   "ats": "ashby",
+   "slug": "sift"
+  },
+  {
+   "company": "ComplyAdvantage",
+   "ats": "greenhouse",
+   "slug": "complyadvantage"
+  },
+  {
+   "company": "Alloy",
+   "ats": "greenhouse",
+   "slug": "alloy"
+  },
+  {
+   "company": "Feedzai",
+   "ats": "greenhouse",
+   "slug": "feedzai"
+  },
+  {
+   "company": "Flipp",
+   "ats": "greenhouse",
+   "slug": "flipp"
+  },
+  {
+   "company": "Gemini",
+   "ats": "greenhouse",
+   "slug": "gemini"
+  },
+  {
+   "company": "Lightspeed",
+   "ats": "ashby",
+   "slug": "lightspeed"
+  },
+  {
+   "company": "Propel Holdings",
+   "ats": "ashby",
+   "slug": "propel"
+  },
+  {
+   "company": "Tenstorrent",
+   "ats": "greenhouse",
+   "slug": "tenstorrent"
+  },
+  {
+   "company": "Waabi",
+   "ats": "lever",
+   "slug": "waabi"
+  },
+  {
+   "company": "Instacart",
+   "ats": "greenhouse",
+   "slug": "instacart"
+  },
+  {
+   "company": "Airwallex",
+   "ats": "ashby",
+   "slug": "airwallex"
+  },
+  {
+   "company": "Twilio",
+   "ats": "greenhouse",
+   "slug": "twilio"
+  },
+  {
+   "company": "Mozilla",
+   "ats": "greenhouse",
+   "slug": "mozilla"
+  },
+  {
+   "company": "Datadog",
+   "ats": "greenhouse",
+   "slug": "datadog"
+  },
+  {
+   "company": "Achievers",
+   "ats": "lever",
+   "slug": "achievers"
+  },
+  {
+   "company": "Loopio",
+   "ats": "ashby",
+   "slug": "loopio"
+  },
+  {
+   "company": "Marqeta",
+   "ats": "greenhouse",
+   "slug": "marqeta"
+  },
+  {
+   "company": "Plaid",
+   "ats": "ashby",
+   "slug": "plaid"
+  },
+  {
+   "company": "Mercury",
+   "ats": "greenhouse",
+   "slug": "mercury"
+  },
+  {
+   "company": "Chime",
+   "ats": "greenhouse",
+   "slug": "chime"
+  },
+  {
+   "company": "Brex",
+   "ats": "greenhouse",
+   "slug": "brex"
+  },
+  {
+   "company": "Modern Treasury",
+   "ats": "ashby",
+   "slug": "moderntreasury"
+  },
+  {
+   "company": "Column",
+   "ats": "ashby",
+   "slug": "column"
+  },
+  {
+   "company": "Payoneer",
+   "ats": "greenhouse",
+   "slug": "payoneer"
+  },
+  {
+   "company": "Adyen",
+   "ats": "greenhouse",
+   "slug": "adyen"
+  },
+  {
+   "company": "Nium",
+   "ats": "lever",
+   "slug": "nium"
+  },
+  {
+   "company": "Monzo",
+   "ats": "greenhouse",
+   "slug": "monzo"
+  },
+  {
+   "company": "N26",
+   "ats": "greenhouse",
+   "slug": "n26"
+  },
+  {
+   "company": "Zapier",
+   "ats": "ashby",
+   "slug": "zapier"
+  },
+  {
+   "company": "Oyster",
+   "ats": "ashby",
+   "slug": "oyster"
+  },
+  {
+   "company": "Close",
+   "ats": "ashby",
+   "slug": "close"
+  },
+  {
+   "company": "Buffer",
+   "ats": "ashby",
+   "slug": "buffer"
+  },
+  {
+   "company": "Supabase",
+   "ats": "ashby",
+   "slug": "supabase"
+  },
+  {
+   "company": "Canonical",
+   "ats": "greenhouse",
+   "slug": "canonical"
+  },
+  {
+   "company": "Upwork",
+   "ats": "greenhouse",
+   "slug": "upwork"
+  },
+  {
+   "company": "Knak",
+   "ats": "greenhouse",
+   "slug": "knak"
+  },
+  {
+   "company": "Borrowell",
+   "ats": "workable",
+   "slug": "borrowell"
+  },
+  {
+   "company": "Tucows",
+   "ats": "greenhouse",
+   "slug": "tucows"
+  },
+  {
+   "company": "RevenueCat",
+   "ats": "ashby",
+   "slug": "revenuecat"
+  },
+  {
+   "company": "Tremendous",
+   "ats": "ashby",
+   "slug": "tremendous"
+  },
+  {
+   "company": "Monarch Money",
+   "ats": "ashby",
+   "slug": "monarchmoney"
+  },
+  {
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "slug": "affirm"
+  },
+  {
+   "company": "Dave Inc",
+   "ats": "ashby",
+   "slug": "dave"
+  },
+  {
+   "company": "Alpaca",
+   "ats": "greenhouse",
+   "slug": "alpaca"
+  },
+  {
+   "company": "Stedi",
+   "ats": "ashby",
+   "slug": "stedi"
+  },
+  {
+   "company": "Customer.io",
+   "ats": "greenhouse",
+   "slug": "customerio"
+  },
+  {
+   "company": "Kit",
+   "ats": "ashby",
+   "slug": "kit"
+  },
+  {
+   "company": "Trail of Bits",
+   "ats": "workable",
+   "slug": "trailofbits"
+  },
+  {
+   "company": "Grafana Labs",
+   "ats": "greenhouse",
+   "slug": "grafanalabs"
+  },
+  {
+   "company": "Publitas",
+   "ats": "recruitee",
+   "slug": "publitas"
+  },
+  {
+   "company": "MailerLite",
+   "ats": "recruitee",
+   "slug": "mailerlite"
+  },
+  {
+   "company": "Outschool",
+   "ats": "ashby",
+   "slug": "outschool"
+  },
+  {
+   "company": "Thumbtack",
+   "ats": "ashby",
+   "slug": "thumbtack"
+  },
+  {
+   "company": "Nearform",
+   "ats": "greenhouse",
+   "slug": "nearform"
+  },
+  {
+   "company": "Superside",
+   "ats": "lever",
+   "slug": "superside"
+  },
+  {
+   "company": "Buildkite",
+   "ats": "greenhouse",
+   "slug": "buildkite"
+  },
+  {
+   "company": "Prolific",
+   "ats": "greenhouse",
+   "slug": "prolific"
+  },
+  {
+   "company": "Docker",
+   "ats": "ashby",
+   "slug": "docker"
+  },
+  {
+   "company": "Modus Create",
+   "ats": "greenhouse",
+   "slug": "moduscreate"
+  },
+  {
+   "company": "Huntress",
+   "ats": "greenhouse",
+   "slug": "huntress"
+  },
+  {
+   "company": "Leap Health",
+   "ats": "ashby",
+   "slug": "leap"
+  },
+  {
+   "company": "Quora",
+   "ats": "ashby",
+   "slug": "quora"
+  },
+  {
+   "company": "Stable.work",
+   "ats": "ashby",
+   "slug": "stable"
+  },
+  {
+   "company": "Shopistry",
+   "ats": "smartrecruiters",
+   "slug": "shopistry"
+  },
+  {
+   "company": "International Financial Group",
+   "ats": "greenhouse",
+   "slug": "international"
+  },
+  {
+   "company": "DoiT",
+   "ats": "greenhouse",
+   "slug": "doitintl"
+  },
+  {
+   "company": "cross-ING AG",
+   "ats": "recruitee",
+   "slug": "crossing"
+  },
+  {
+   "company": "Reddit",
+   "ats": "greenhouse",
+   "slug": "reddit"
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "slug": "servicenow"
+  },
+  {
+   "company": "Samsara",
+   "ats": "greenhouse",
+   "slug": "samsara"
+  },
+  {
+   "company": "StackAdapt",
+   "ats": "greenhouse",
+   "slug": "stackadapt"
+  },
+  {
+   "company": "Cloudbeds",
+   "ats": "greenhouse",
+   "slug": "cloudbeds"
+  },
+  {
+   "company": "Cresta",
+   "ats": "greenhouse",
+   "slug": "cresta"
+  },
+  {
+   "company": "Emplifi",
+   "ats": "greenhouse",
+   "slug": "emplifi"
+  },
+  {
+   "company": "Garner Health",
+   "ats": "greenhouse",
+   "slug": "garnerhealth"
+  },
+  {
+   "company": "GrowthLoop",
+   "ats": "greenhouse",
+   "slug": "growthloop"
+  },
+  {
+   "company": "clickhouse",
+   "ats": "ashby",
+   "slug": "clickhouse"
+  },
+  {
+   "company": "pure storage",
+   "ats": "greenhouse",
+   "slug": "purestorage"
+  },
+  {
+   "company": "soracom",
+   "ats": "workable",
+   "slug": "soracom"
+  },
+  {
+   "company": "nebius",
+   "ats": "greenhouse",
+   "slug": "nebius"
+  },
+  {
+   "company": "companycam",
+   "ats": "ashby",
+   "slug": "companycam"
+  },
+  {
+   "company": "credible",
+   "ats": "greenhouse",
+   "slug": "credible"
+  },
+  {
+   "company": "torc robotics",
+   "ats": "greenhouse",
+   "slug": "torcrobotics"
+  },
+  {
+   "company": "stellar cyber",
+   "ats": "workable",
+   "slug": "stellar-cyber"
+  },
+  {
+   "company": "flosum",
+   "ats": "workable",
+   "slug": "flosum"
+  },
+  {
+   "company": "Airtable",
+   "ats": "greenhouse",
+   "slug": "airtable"
+  },
+  {
+   "company": "Collibra",
+   "ats": "greenhouse",
+   "slug": "collibra"
+  },
+  {
+   "company": "Common Room",
+   "ats": "ashby",
+   "slug": "commonroom"
+  },
+  {
+   "company": "Tines",
+   "ats": "greenhouse",
+   "slug": "tines"
+  },
+  {
+   "company": "Hightouch",
+   "ats": "ashby",
+   "slug": "hightouch"
+  },
+  {
+   "company": "Hospitable",
+   "ats": "workable",
+   "slug": "hospitable"
+  },
+  {
+   "company": "ServiceTitan",
+   "ats": "smartrecruiters",
+   "slug": "servicetitan"
+  },
+  {
+   "company": "Tekion",
+   "ats": "ashby",
+   "slug": "tekion"
+  },
+  {
+   "company": "Flinks",
+   "ats": "workable",
+   "slug": "flinks"
+  },
+  {
+   "company": "Sierra",
+   "ats": "ashby",
+   "slug": "sierra"
+  },
+  {
+   "company": "Decagon",
+   "ats": "ashby",
+   "slug": "decagon"
+  },
+  {
+   "company": "Warp",
+   "ats": "greenhouse",
+   "slug": "warp"
+  },
+  {
+   "company": "Mintlify",
+   "ats": "ashby",
+   "slug": "mintlify"
+  },
+  {
+   "company": "Resend",
+   "ats": "ashby",
+   "slug": "resend"
+  },
+  {
+   "company": "WorkOS",
+   "ats": "ashby",
+   "slug": "workos"
+  },
+  {
+   "company": "Baseten",
+   "ats": "ashby",
+   "slug": "baseten"
+  },
+  {
+   "company": "Fireworks AI",
+   "ats": "ashby",
+   "slug": "fireworks"
+  },
+  {
+   "company": "CoreWeave",
+   "ats": "greenhouse",
+   "slug": "coreweave"
+  },
+  {
+   "company": "Hopper",
+   "ats": "ashby",
+   "slug": "hopper"
+  },
+  {
+   "company": "Poka",
+   "ats": "greenhouse",
+   "slug": "poka"
+  },
+  {
+   "company": "AppDirect",
+   "ats": "greenhouse",
+   "slug": "appdirect"
+  },
+  {
+   "company": "Mirego",
+   "ats": "lever",
+   "slug": "mirego"
+  },
+  {
+   "company": "Magnet Forensics",
+   "ats": "lever",
+   "slug": "magnetforensics"
+  },
+  {
+   "company": "D2L",
+   "ats": "greenhouse",
+   "slug": "d2l"
+  },
+  {
+   "company": "Miovision",
+   "ats": "ashby",
+   "slug": "miovision"
+  },
+  {
+   "company": "CoLab Software",
+   "ats": "greenhouse",
+   "slug": "colabsoftware"
+  },
+  {
+   "company": "Sonrai Security",
+   "ats": "lever",
+   "slug": "sonrai-security"
+  },
+  {
+   "company": "Wattpad",
+   "ats": "lever",
+   "slug": "wattpad"
+  },
+  {
+   "company": "Top Hat",
+   "ats": "ashby",
+   "slug": "top-hat"
+  },
+  {
+   "company": "Ritual",
+   "ats": "greenhouse",
+   "slug": "ritual"
+  },
+  {
+   "company": "Questrade",
+   "ats": "greenhouse",
+   "slug": "questrade"
+  },
+  {
+   "company": "Geotab",
+   "ats": "greenhouse",
+   "slug": "geotab"
+  },
+  {
+   "company": "Assent",
+   "ats": "smartrecruiters",
+   "slug": "assent"
+  },
+  {
+   "company": "Unbounce",
+   "ats": "greenhouse",
+   "slug": "unbounce"
+  },
+  {
+   "company": "Dapper Labs",
+   "ats": "ashby",
+   "slug": "dapper"
+  },
+  {
+   "company": "Visier",
+   "ats": "ashby",
+   "slug": "visier"
+  },
+  {
+   "company": "Diligent",
+   "ats": "greenhouse",
+   "slug": "diligentcorporation"
+  },
+  {
+   "company": "AbCellera",
+   "ats": "greenhouse",
+   "slug": "abcellera"
+  },
+  {
+   "company": "Global Relay",
+   "ats": "greenhouse",
+   "slug": "globalrelay"
+  },
+  {
+   "company": "Spare Labs",
+   "ats": "ashby",
+   "slug": "spare"
+  },
+  {
+   "company": "Dialpad",
+   "ats": "greenhouse",
+   "slug": "dialpad"
+  },
+  {
+   "company": "7shifts",
+   "ats": "ashby",
+   "slug": "7shifts"
+  },
+  {
+   "company": "Rival Technologies",
+   "ats": "greenhouse",
+   "slug": "rivaltechnologies"
+  },
+  {
+   "company": "Solink",
+   "ats": "ashby",
+   "slug": "solink"
+  },
+  {
+   "company": "Wayflyer",
+   "ats": "ashby",
+   "slug": "wayflyer"
+  },
+  {
+   "company": "Flipdish",
+   "ats": "greenhouse",
+   "slug": "flipdish"
+  },
+  {
+   "company": "LetsGetChecked",
+   "ats": "smartrecruiters",
+   "slug": "letsgetchecked"
+  },
+  {
+   "company": "Kitman Labs",
+   "ats": "smartrecruiters",
+   "slug": "kitmanlabs"
+  },
+  {
+   "company": "Evervault",
+   "ats": "ashby",
+   "slug": "evervault"
+  },
+  {
+   "company": "Workhuman",
+   "ats": "ashby",
+   "slug": "workhuman"
+  },
+  {
+   "company": "Meesho",
+   "ats": "lever",
+   "slug": "meesho"
+  },
+  {
+   "company": "Swiggy",
+   "ats": "smartrecruiters",
+   "slug": "swiggy"
+  },
+  {
+   "company": "NoBroker",
+   "ats": "smartrecruiters",
+   "slug": "nobroker"
+  },
+  {
+   "company": "Cars24",
+   "ats": "smartrecruiters",
+   "slug": "cars24"
+  },
+  {
+   "company": "Porter",
+   "ats": "greenhouse",
+   "slug": "porter"
+  },
+  {
+   "company": "Unacademy",
+   "ats": "smartrecruiters",
+   "slug": "unacademy"
+  },
+  {
+   "company": "Scaler",
+   "ats": "ashby",
+   "slug": "scaler"
+  },
+  {
+   "company": "Groww",
+   "ats": "greenhouse",
+   "slug": "groww"
+  },
+  {
+   "company": "Pine Labs",
+   "ats": "greenhouse",
+   "slug": "pine"
+  },
+  {
+   "company": "Upstox",
+   "ats": "smartrecruiters",
+   "slug": "upstox"
+  },
+  {
+   "company": "Fampay",
+   "ats": "lever",
+   "slug": "fampay"
+  },
+  {
+   "company": "Loop Health",
+   "ats": "smartrecruiters",
+   "slug": "loophealth"
+  },
+  {
+   "company": "Lendingkart",
+   "ats": "smartrecruiters",
+   "slug": "lendingkart"
+  },
+  {
+   "company": "Freshworks",
+   "ats": "smartrecruiters",
+   "slug": "freshworks"
+  },
+  {
+   "company": "Druva",
+   "ats": "greenhouse",
+   "slug": "druva"
+  },
+  {
+   "company": "Observe.AI",
+   "ats": "greenhouse",
+   "slug": "observeai"
+  },
+  {
+   "company": "Whatfix",
+   "ats": "smartrecruiters",
+   "slug": "whatfix"
+  },
+  {
+   "company": "Hevo Data",
+   "ats": "lever",
+   "slug": "hevodata"
+  },
+  {
+   "company": "SigNoz",
+   "ats": "ashby",
+   "slug": "signoz"
+  },
+  {
+   "company": "Instahyre",
+   "ats": "smartrecruiters",
+   "slug": "instahyre"
+  },
+  {
+   "company": "Sarvam AI",
+   "ats": "ashby",
+   "slug": "sarvam"
+  },
+  {
+   "company": "Ghost",
+   "ats": "greenhouse",
+   "slug": "ghost"
+  },
+  {
+   "company": "Articulate",
+   "ats": "lever",
+   "slug": "articulate"
+  },
+  {
+   "company": "ActiveCampaign",
+   "ats": "lever",
+   "slug": "activecampaign"
+  },
+  {
+   "company": "Time Doctor",
+   "ats": "smartrecruiters",
+   "slug": "timedoctor"
+  },
+  {
+   "company": "Tailscale",
+   "ats": "greenhouse",
+   "slug": "tailscale"
+  },
+  {
+   "company": "Mattermost",
+   "ats": "greenhouse",
+   "slug": "mattermost"
+  },
+  {
+   "company": "Bitwarden",
+   "ats": "greenhouse",
+   "slug": "bitwarden"
+  },
+  {
+   "company": "Udacity",
+   "ats": "greenhouse",
+   "slug": "udacity"
+  },
+  {
+   "company": "Sticker Mule",
+   "ats": "ashby",
+   "slug": "stickermule"
+  },
+  {
+   "company": "Dribbble",
+   "ats": "smartrecruiters",
+   "slug": "dribbble"
+  },
+  {
+   "company": "Lemon.io",
+   "ats": "ashby",
+   "slug": "lemon-io"
+  },
+  {
+   "company": "Kinsta",
+   "ats": "lever",
+   "slug": "kinsta"
+  },
+  {
+   "company": "Pantheon",
+   "ats": "greenhouse",
+   "slug": "pantheon"
+  },
+  {
+   "company": "Acquia",
+   "ats": "greenhouse",
+   "slug": "acquia"
+  },
+  {
+   "company": "Chainguard",
+   "ats": "greenhouse",
+   "slug": "chainguard"
+  },
+  {
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "slug": "scaleai"
+  },
+  {
+   "company": "Labelbox",
+   "ats": "greenhouse",
+   "slug": "labelbox"
+  },
+  {
+   "company": "Snorkel AI",
+   "ats": "greenhouse",
+   "slug": "snorkelai"
+  },
+  {
+   "company": "Anyscale",
+   "ats": "ashby",
+   "slug": "anyscale"
+  },
+  {
+   "company": "Together AI",
+   "ats": "greenhouse",
+   "slug": "togetherai"
+  },
+  {
+   "company": "Perplexity",
+   "ats": "ashby",
+   "slug": "perplexity"
+  },
+  {
+   "company": "Writer",
+   "ats": "ashby",
+   "slug": "writer"
+  },
+  {
+   "company": "Runway",
+   "ats": "ashby",
+   "slug": "runway"
+  },
+  {
+   "company": "Speechify",
+   "ats": "greenhouse",
+   "slug": "speechify"
+  },
+  {
+   "company": "Owl Labs",
+   "ats": "greenhouse",
+   "slug": "owllabs"
+  },
+  {
+   "company": "Invisible Technologies",
+   "ats": "smartrecruiters",
+   "slug": "invisibletechnologies"
+  },
+  {
+   "company": "Clipboard Health",
+   "ats": "smartrecruiters",
+   "slug": "clipboardhealth"
+  },
+  {
+   "company": "Mercor",
+   "ats": "ashby",
+   "slug": "mercor"
+  },
+  {
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "slug": "Wise"
+  },
+  {
+   "company": "GoCardless",
+   "ats": "greenhouse",
+   "slug": "gocardless"
+  },
+  {
+   "company": "TrueLayer",
+   "ats": "ashby",
+   "slug": "truelayer"
+  },
+  {
+   "company": "Moneybox",
+   "ats": "ashby",
+   "slug": "moneybox"
+  },
+  {
+   "company": "Freetrade",
+   "ats": "ashby",
+   "slug": "freetrade"
+  },
+  {
+   "company": "Trading 212",
+   "ats": "ashby",
+   "slug": "trading212"
+  },
+  {
+   "company": "OakNorth",
+   "ats": "ashby",
+   "slug": "oaknorth"
+  },
+  {
+   "company": "Tide",
+   "ats": "greenhouse",
+   "slug": "tide"
+  },
+  {
+   "company": "Cleo",
+   "ats": "greenhouse",
+   "slug": "cleo"
+  },
+  {
+   "company": "Marshmallow",
+   "ats": "ashby",
+   "slug": "marshmallow"
+  },
+  {
+   "company": "Paddle",
+   "ats": "ashby",
+   "slug": "paddle"
+  },
+  {
+   "company": "Primer",
+   "ats": "ashby",
+   "slug": "primer"
+  },
+  {
+   "company": "Thought Machine",
+   "ats": "ashby",
+   "slug": "thought-machine"
+  },
+  {
+   "company": "Funding Circle",
+   "ats": "ashby",
+   "slug": "fundingcircle"
+  },
+  {
+   "company": "Capital on Tap",
+   "ats": "greenhouse",
+   "slug": "capitalontap"
+  },
+  {
+   "company": "Allica Bank",
+   "ats": "ashby",
+   "slug": "allica-bank"
+  },
+  {
+   "company": "Ebury",
+   "ats": "greenhouse",
+   "slug": "ebury"
+  },
+  {
+   "company": "Thunes",
+   "ats": "greenhouse",
+   "slug": "thunes"
+  },
+  {
+   "company": "ClearBank",
+   "ats": "ashby",
+   "slug": "clearbank"
+  },
+  {
+   "company": "Deliveroo",
+   "ats": "greenhouse",
+   "slug": "deliveroo"
+  },
+  {
+   "company": "Gousto",
+   "ats": "smartrecruiters",
+   "slug": "gousto"
+  },
+  {
+   "company": "Multiverse",
+   "ats": "ashby",
+   "slug": "multiverse"
+  },
+  {
+   "company": "Cognism",
+   "ats": "greenhouse",
+   "slug": "cognism"
+  },
+  {
+   "company": "Synthesia",
+   "ats": "ashby",
+   "slug": "synthesia"
+  },
+  {
+   "company": "ElevenLabs",
+   "ats": "ashby",
+   "slug": "elevenlabs"
+  },
+  {
+   "company": "Faculty",
+   "ats": "ashby",
+   "slug": "faculty"
+  },
+  {
+   "company": "Accurx",
+   "ats": "ashby",
+   "slug": "accurx"
+  },
+  {
+   "company": "Flo Health",
+   "ats": "greenhouse",
+   "slug": "flohealth"
+  },
+  {
+   "company": "Birdie",
+   "ats": "ashby",
+   "slug": "birdie"
+  },
+  {
+   "company": "Moonpig",
+   "ats": "lever",
+   "slug": "moonpig"
+  },
+  {
+   "company": "Gymshark",
+   "ats": "greenhouse",
+   "slug": "gymshark"
+  },
+  {
+   "company": "Motorway",
+   "ats": "ashby",
+   "slug": "motorway"
+  },
+  {
+   "company": "Carwow",
+   "ats": "ashby",
+   "slug": "carwow"
+  },
+  {
+   "company": "Lawhive",
+   "ats": "ashby",
+   "slug": "lawhive"
+  },
+  {
+   "company": "Kaluza",
+   "ats": "ashby",
+   "slug": "kaluza"
+  },
+  {
+   "company": "Too Good To Go",
+   "ats": "ashby",
+   "slug": "toogoodtogo"
+  },
+  {
+   "company": "Brainly",
+   "ats": "ashby",
+   "slug": "brainly"
+  },
+  {
+   "company": "Khan Academy",
+   "ats": "greenhouse",
+   "slug": "khanacademy"
+  },
+  {
+   "company": "Brilliant",
+   "ats": "lever",
+   "slug": "brilliant"
+  },
+  {
+   "company": "Guild",
+   "ats": "greenhouse",
+   "slug": "guild"
+  },
+  {
+   "company": "ClassDojo",
+   "ats": "ashby",
+   "slug": "classdojo"
+  },
+  {
+   "company": "Newsela",
+   "ats": "greenhouse",
+   "slug": "newsela"
+  },
+  {
+   "company": "Preply",
+   "ats": "ashby",
+   "slug": "preply"
+  },
+  {
+   "company": "Cambly",
+   "ats": "ashby",
+   "slug": "cambly"
+  },
+  {
+   "company": "Babbel",
+   "ats": "ashby",
+   "slug": "babbel"
+  },
+  {
+   "company": "Brightwheel",
+   "ats": "ashby",
+   "slug": "brightwheel"
+  },
+  {
+   "company": "Poshmark",
+   "ats": "ashby",
+   "slug": "poshmark"
+  },
+  {
+   "company": "Rent the Runway",
+   "ats": "greenhouse",
+   "slug": "renttherunway"
+  },
+  {
+   "company": "Sleeper",
+   "ats": "ashby",
+   "slug": "sleeper"
+  },
+  {
+   "company": "Betterment",
+   "ats": "greenhouse",
+   "slug": "betterment"
+  },
+  {
+   "company": "Wealthfront",
+   "ats": "lever",
+   "slug": "wealthfront"
+  },
+  {
+   "company": "Acorns",
+   "ats": "ashby",
+   "slug": "acorns"
+  },
+  {
+   "company": "Greenlight",
+   "ats": "lever",
+   "slug": "greenlight"
+  },
+  {
+   "company": "Upstart",
+   "ats": "greenhouse",
+   "slug": "upstart"
+  },
+  {
+   "company": "Lithic",
+   "ats": "greenhouse",
+   "slug": "lithic"
+  },
+  {
+   "company": "Synctera",
+   "ats": "ashby",
+   "slug": "synctera"
+  },
+  {
+   "company": "Treasury Prime",
+   "ats": "greenhouse",
+   "slug": "treasuryprime"
+  },
+  {
+   "company": "Expensify",
+   "ats": "ashby",
+   "slug": "expensify"
+  },
+  {
+   "company": "Socure",
+   "ats": "ashby",
+   "slug": "socure"
+  },
+  {
+   "company": "Middesk",
+   "ats": "ashby",
+   "slug": "middesk"
+  },
+  {
+   "company": "Payabli",
+   "ats": "ashby",
+   "slug": "payabli"
+  },
+  {
+   "company": "Highnote",
+   "ats": "greenhouse",
+   "slug": "highnote"
+  },
+  {
+   "company": "Imprint",
+   "ats": "ashby",
+   "slug": "imprint"
+  },
+  {
+   "company": "Mission Lane",
+   "ats": "greenhouse",
+   "slug": "missionlane"
+  },
+  {
+   "company": "Kikoff",
+   "ats": "greenhouse",
+   "slug": "kikoff"
+  },
+  {
+   "company": "Self Financial",
+   "ats": "greenhouse",
+   "slug": "selffinancial"
+  },
+  {
+   "company": "Possible Finance",
+   "ats": "ashby",
+   "slug": "possible-finance"
+  },
+  {
+   "company": "EarnIn",
+   "ats": "greenhouse",
+   "slug": "earnin"
+  },
+  {
+   "company": "Brigit",
+   "ats": "ashby",
+   "slug": "brigit"
+  },
+  {
+   "company": "M1 Finance",
+   "ats": "smartrecruiters",
+   "slug": "m1finance"
+  },
+  {
+   "company": "Carta",
+   "ats": "greenhouse",
+   "slug": "carta"
+  },
+  {
+   "company": "AngelList",
+   "ats": "lever",
+   "slug": "angellist"
+  },
+  {
+   "company": "Capchase",
+   "ats": "ashby",
+   "slug": "capchase"
+  },
+  {
+   "company": "Fireblocks",
+   "ats": "greenhouse",
+   "slug": "fireblocks"
+  },
+  {
+   "company": "Alchemy",
+   "ats": "ashby",
+   "slug": "alchemy"
+  },
+  {
+   "company": "Lemonade",
+   "ats": "ashby",
+   "slug": "lemonade"
+  },
+  {
+   "company": "Openly",
+   "ats": "ashby",
+   "slug": "openly"
+  },
+  {
+   "company": "Branch Insurance",
+   "ats": "ashby",
+   "slug": "branchinsurance"
+  },
+  {
+   "company": "Pie Insurance",
+   "ats": "greenhouse",
+   "slug": "pieinsurance"
+  },
+  {
+   "company": "Ethos",
+   "ats": "greenhouse",
+   "slug": "ethos"
+  },
+  {
+   "company": "Ladder",
+   "ats": "ashby",
+   "slug": "ladder"
+  },
+  {
+   "company": "Bestow",
+   "ats": "ashby",
+   "slug": "bestow"
+  },
+  {
+   "company": "Insurify",
+   "ats": "greenhouse",
+   "slug": "insurify"
+  },
+  {
+   "company": "EverQuote",
+   "ats": "greenhouse",
+   "slug": "everquote"
+  },
+  {
+   "company": "Pacaso",
+   "ats": "greenhouse",
+   "slug": "pacaso"
+  },
+  {
+   "company": "Roofstock",
+   "ats": "greenhouse",
+   "slug": "roofstock"
+  },
+  {
+   "company": "Lyra Health",
+   "ats": "lever",
+   "slug": "lyrahealth"
+  },
+  {
+   "company": "Modern Health",
+   "ats": "greenhouse",
+   "slug": "modernhealth"
+  },
+  {
+   "company": "Talkspace",
+   "ats": "greenhouse",
+   "slug": "talkspace"
+  },
+  {
+   "company": "Included Health",
+   "ats": "lever",
+   "slug": "includedhealth"
+  },
+  {
+   "company": "Devoted Health",
+   "ats": "smartrecruiters",
+   "slug": "devotedhealth"
+  },
+  {
+   "company": "Komodo Health",
+   "ats": "greenhouse",
+   "slug": "komodohealth"
+  },
+  {
+   "company": "Omada Health",
+   "ats": "greenhouse",
+   "slug": "omadahealth"
+  },
+  {
+   "company": "Hinge Health",
+   "ats": "ashby",
+   "slug": "hinge-health"
+  },
+  {
+   "company": "Sword Health",
+   "ats": "greenhouse",
+   "slug": "swordhealth"
+  },
+  {
+   "company": "Virta Health",
+   "ats": "ashby",
+   "slug": "virtahealth"
+  },
+  {
+   "company": "Turquoise Health",
+   "ats": "ashby",
+   "slug": "turquoise-health"
+  },
+  {
+   "company": "Nomi Health",
+   "ats": "lever",
+   "slug": "nomihealth"
+  },
+  {
+   "company": "Commure",
+   "ats": "ashby",
+   "slug": "commure"
+  },
+  {
+   "company": "Abridge",
+   "ats": "ashby",
+   "slug": "abridge"
+  },
+  {
+   "company": "Suki",
+   "ats": "greenhouse",
+   "slug": "suki"
+  },
+  {
+   "company": "Headway",
+   "ats": "ashby",
+   "slug": "headway"
+  },
+  {
+   "company": "Grow Therapy",
+   "ats": "ashby",
+   "slug": "grow-therapy"
+  },
+  {
+   "company": "SonderMind",
+   "ats": "ashby",
+   "slug": "sondermind"
+  },
+  {
+   "company": "Two Chairs",
+   "ats": "greenhouse",
+   "slug": "twochairs"
+  },
+  {
+   "company": "Maven Clinic",
+   "ats": "greenhouse",
+   "slug": "mavenclinic"
+  },
+  {
+   "company": "Carrot Fertility",
+   "ats": "greenhouse",
+   "slug": "carrotfertility"
+  },
+  {
+   "company": "Medely",
+   "ats": "ashby",
+   "slug": "medely"
+  },
+  {
+   "company": "Capsule",
+   "ats": "ashby",
+   "slug": "capsule"
+  },
+  {
+   "company": "Pomelo Care",
+   "ats": "ashby",
+   "slug": "pomelo-care"
+  },
+  {
+   "company": "Infinitus",
+   "ats": "ashby",
+   "slug": "infinitus"
+  },
+  {
+   "company": "Candid Health",
+   "ats": "ashby",
+   "slug": "candidhealth"
+  },
+  {
+   "company": "Elation Health",
+   "ats": "greenhouse",
+   "slug": "elationhealth"
+  },
+  {
+   "company": "Healthie",
+   "ats": "greenhouse",
+   "slug": "healthie"
+  },
+  {
+   "company": "Canvas Medical",
+   "ats": "lever",
+   "slug": "canvasmedical"
+  },
+  {
+   "company": "Zus Health",
+   "ats": "lever",
+   "slug": "zushealth"
+  },
+  {
+   "company": "Eight Sleep",
+   "ats": "ashby",
+   "slug": "eightsleep"
+  },
+  {
+   "company": "Parsley Health",
+   "ats": "greenhouse",
+   "slug": "parsleyhealth"
+  },
+  {
+   "company": "Charlie Health",
+   "ats": "greenhouse",
+   "slug": "charliehealth"
+  },
+  {
+   "company": "Ophelia",
+   "ats": "greenhouse",
+   "slug": "ophelia"
+  },
+  {
+   "company": "Bicycle Health",
+   "ats": "greenhouse",
+   "slug": "bicyclehealth"
+  },
+  {
+   "company": "Boulder Care",
+   "ats": "ashby",
+   "slug": "boulder-care"
+  },
+  {
+   "company": "Workit Health",
+   "ats": "greenhouse",
+   "slug": "workithealth"
+  },
+  {
+   "company": "Everlywell",
+   "ats": "lever",
+   "slug": "everlywell"
+  },
+  {
+   "company": "Wellth",
+   "ats": "ashby",
+   "slug": "wellth"
+  },
+  {
+   "company": "Aledade",
+   "ats": "lever",
+   "slug": "aledade"
+  },
+  {
+   "company": "SmarterDx",
+   "ats": "greenhouse",
+   "slug": "smarterdx"
+  },
+  {
+   "company": "Healthjoy",
+   "ats": "greenhouse",
+   "slug": "healthjoy"
+  },
+  {
+   "company": "Sana Benefits",
+   "ats": "lever",
+   "slug": "sanabenefits"
+  },
+  {
+   "company": "ClickUp",
+   "ats": "ashby",
+   "slug": "clickup"
+  },
+  {
+   "company": "Calendly",
+   "ats": "greenhouse",
+   "slug": "calendly"
+  },
+  {
+   "company": "Help Scout",
+   "ats": "ashby",
+   "slug": "helpscout"
+  },
+  {
+   "company": "Gorgias",
+   "ats": "ashby",
+   "slug": "gorgias"
+  },
+  {
+   "company": "Outreach",
+   "ats": "lever",
+   "slug": "outreach"
+  },
+  {
+   "company": "Salesloft",
+   "ats": "greenhouse",
+   "slug": "salesloft"
+  },
+  {
+   "company": "Apollo",
+   "ats": "ashby",
+   "slug": "apollo"
+  },
+  {
+   "company": "Showpad",
+   "ats": "greenhouse",
+   "slug": "showpad"
+  },
+  {
+   "company": "Mindtickle",
+   "ats": "lever",
+   "slug": "mindtickle"
+  },
+  {
+   "company": "Otter.ai",
+   "ats": "greenhouse",
+   "slug": "otterai"
+  },
+  {
+   "company": "6sense",
+   "ats": "greenhouse",
+   "slug": "6sense"
+  },
+  {
+   "company": "Demandbase",
+   "ats": "ashby",
+   "slug": "demandbase"
+  },
+  {
+   "company": "Sprout Social",
+   "ats": "greenhouse",
+   "slug": "sproutsocial"
+  },
+  {
+   "company": "Brandwatch",
+   "ats": "greenhouse",
+   "slug": "brandwatch"
+  },
+  {
+   "company": "Muck Rack",
+   "ats": "greenhouse",
+   "slug": "muckrack"
+  },
+  {
+   "company": "Iterable",
+   "ats": "ashby",
+   "slug": "iterable"
+  },
+  {
+   "company": "Braze",
+   "ats": "greenhouse",
+   "slug": "braze"
+  },
+  {
+   "company": "Attentive",
+   "ats": "greenhouse",
+   "slug": "attentive"
+  },
+  {
+   "company": "Postscript",
+   "ats": "greenhouse",
+   "slug": "postscript"
+  },
+  {
+   "company": "Yotpo",
+   "ats": "greenhouse",
+   "slug": "yotpo"
+  },
+  {
+   "company": "Okendo",
+   "ats": "lever",
+   "slug": "okendo"
+  },
+  {
+   "company": "Recharge",
+   "ats": "ashby",
+   "slug": "recharge"
+  },
+  {
+   "company": "Triple Whale",
+   "ats": "greenhouse",
+   "slug": "triplewhale"
+  },
+  {
+   "company": "Northbeam",
+   "ats": "greenhouse",
+   "slug": "northbeam"
+  },
+  {
+   "company": "Workato",
+   "ats": "greenhouse",
+   "slug": "workato"
+  },
+  {
+   "company": "Celigo",
+   "ats": "greenhouse",
+   "slug": "celigo"
+  },
+  {
+   "company": "Apollo GraphQL",
+   "ats": "ashby",
+   "slug": "apollo-graphql"
+  },
+  {
+   "company": "Netlify",
+   "ats": "greenhouse",
+   "slug": "netlify"
+  },
+  {
+   "company": "Vercel",
+   "ats": "greenhouse",
+   "slug": "vercel"
+  },
+  {
+   "company": "Render",
+   "ats": "ashby",
+   "slug": "render"
+  },
+  {
+   "company": "Railway",
+   "ats": "ashby",
+   "slug": "railway"
+  },
+  {
+   "company": "Secureframe",
+   "ats": "ashby",
+   "slug": "secureframe"
+  },
+  {
+   "company": "Material Security",
+   "ats": "ashby",
+   "slug": "materialsecurity"
+  },
+  {
+   "company": "Expel",
+   "ats": "greenhouse",
+   "slug": "expel"
+  },
+  {
+   "company": "Blumira",
+   "ats": "greenhouse",
+   "slug": "blumira"
+  },
+  {
+   "company": "Coalition",
+   "ats": "greenhouse",
+   "slug": "coalition"
+  },
+  {
+   "company": "At-Bay",
+   "ats": "greenhouse",
+   "slug": "atbay"
+  },
+  {
+   "company": "Fivetran",
+   "ats": "greenhouse",
+   "slug": "fivetran"
+  },
+  {
+   "company": "Airbyte",
+   "ats": "ashby",
+   "slug": "airbyte"
+  },
+  {
+   "company": "Astronomer",
+   "ats": "ashby",
+   "slug": "astronomer"
+  },
+  {
+   "company": "Prefect",
+   "ats": "ashby",
+   "slug": "prefect"
+  },
+  {
+   "company": "Sigma Computing",
+   "ats": "greenhouse",
+   "slug": "sigmacomputing"
+  },
+  {
+   "company": "Starburst",
+   "ats": "greenhouse",
+   "slug": "starburst"
+  },
+  {
+   "company": "Cockroach Labs",
+   "ats": "greenhouse",
+   "slug": "cockroachlabs"
+  },
+  {
+   "company": "PlanetScale",
+   "ats": "greenhouse",
+   "slug": "planetscale"
+  },
+  {
+   "company": "SingleStore",
+   "ats": "greenhouse",
+   "slug": "singlestore"
+  },
+  {
+   "company": "CircleCI",
+   "ats": "greenhouse",
+   "slug": "circleci"
+  },
+  {
+   "company": "JFrog",
+   "ats": "greenhouse",
+   "slug": "jfrog"
+  },
+  {
+   "company": "LaunchDarkly",
+   "ats": "greenhouse",
+   "slug": "launchdarkly"
+  },
+  {
+   "company": "Sentry",
+   "ats": "ashby",
+   "slug": "sentry"
+  },
+  {
+   "company": "Honeycomb",
+   "ats": "greenhouse",
+   "slug": "honeycomb"
+  },
+  {
+   "company": "Contentful",
+   "ats": "greenhouse",
+   "slug": "contentful"
+  },
+  {
+   "company": "Sanity",
+   "ats": "ashby",
+   "slug": "sanity"
+  },
+  {
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "slug": "justworks"
+  },
+  {
+   "company": "Lattice",
+   "ats": "greenhouse",
+   "slug": "lattice"
+  },
+  {
+   "company": "Culture Amp",
+   "ats": "greenhouse",
+   "slug": "cultureamp"
+  },
+  {
+   "company": "15Five",
+   "ats": "lever",
+   "slug": "15five"
+  },
+  {
+   "company": "Namely",
+   "ats": "smartrecruiters",
+   "slug": "namely"
+  },
+  {
+   "company": "Handshake",
+   "ats": "ashby",
+   "slug": "handshake"
+  },
+  {
+   "company": "Checkr",
+   "ats": "greenhouse",
+   "slug": "checkr"
+  },
+  {
+   "company": "Workstream",
+   "ats": "greenhouse",
+   "slug": "workstream"
+  },
+  {
+   "company": "Paradox",
+   "ats": "ashby",
+   "slug": "paradox"
+  },
+  {
+   "company": "HireVue",
+   "ats": "smartrecruiters",
+   "slug": "hirevue"
+  },
+  {
+   "company": "Beamery",
+   "ats": "ashby",
+   "slug": "beamery"
+  },
+  {
+   "company": "SeekOut",
+   "ats": "greenhouse",
+   "slug": "seekout"
+  },
+  {
+   "company": "Textio",
+   "ats": "greenhouse",
+   "slug": "textio"
+  },
+  {
+   "company": "ZipRecruiter",
+   "ats": "greenhouse",
+   "slug": "ziprecruiter"
+  },
+  {
+   "company": "Toptal",
+   "ats": "lever",
+   "slug": "toptal"
+  },
+  {
+   "company": "Andela",
+   "ats": "ashby",
+   "slug": "andela"
+  },
+  {
+   "company": "Instawork",
+   "ats": "greenhouse",
+   "slug": "instawork"
+  },
+  {
+   "company": "Shiftsmart",
+   "ats": "ashby",
+   "slug": "shiftsmart"
+  },
+  {
+   "company": "Taskrabbit",
+   "ats": "greenhouse",
+   "slug": "taskrabbit"
+  },
+  {
+   "company": "Evolve, Powered by VIVE",
+   "ats": "greenhouse",
+   "slug": "evolve"
+  },
+  {
+   "company": "Hostaway",
+   "ats": "recruitee",
+   "slug": "hostaway"
+  },
+  {
+   "company": "Breezeway",
+   "ats": "greenhouse",
+   "slug": "breezeway"
+  },
+  {
+   "company": "Slice",
+   "ats": "greenhouse",
+   "slug": "slice"
+  },
+  {
+   "company": "ChowNow",
+   "ats": "lever",
+   "slug": "chownow"
+  },
+  {
+   "company": "Homebase",
+   "ats": "ashby",
+   "slug": "homebase"
+  },
+  {
+   "company": "Deputy",
+   "ats": "lever",
+   "slug": "deputy"
+  },
+  {
+   "company": "Connecteam",
+   "ats": "greenhouse",
+   "slug": "connecteam"
+  },
+  {
+   "company": "BuildOps",
+   "ats": "ashby",
+   "slug": "buildops"
+  },
+  {
+   "company": "Fieldwire",
+   "ats": "greenhouse",
+   "slug": "fieldwire"
+  },
+  {
+   "company": "OpenSpace",
+   "ats": "greenhouse",
+   "slug": "openspace"
+  },
+  {
+   "company": "Fleetio",
+   "ats": "greenhouse",
+   "slug": "fleetio"
+  },
+  {
+   "company": "Loadsmart",
+   "ats": "lever",
+   "slug": "loadsmart"
+  },
+  {
+   "company": "project44",
+   "ats": "greenhouse",
+   "slug": "project44"
+  },
+  {
+   "company": "Filevine",
+   "ats": "lever",
+   "slug": "filevine"
+  },
+  {
+   "company": "Harvey",
+   "ats": "ashby",
+   "slug": "harvey"
+  },
+  {
+   "company": "Lawmatics",
+   "ats": "greenhouse",
+   "slug": "lawmatics"
+  },
+  {
+   "company": "Everlaw",
+   "ats": "greenhouse",
+   "slug": "everlaw"
+  },
+  {
+   "company": "Rocket Lawyer",
+   "ats": "greenhouse",
+   "slug": "rocketlawyer"
+  },
+  {
+   "company": "PandaDoc",
+   "ats": "greenhouse",
+   "slug": "pandadoc"
+  },
+  {
+   "company": "Descript",
+   "ats": "greenhouse",
+   "slug": "descript"
+  },
+  {
+   "company": "Duda",
+   "ats": "greenhouse",
+   "slug": "duda"
+  },
+  {
+   "company": "Substack",
+   "ats": "ashby",
+   "slug": "substack"
+  },
+  {
+   "company": "Patreon",
+   "ats": "ashby",
+   "slug": "patreon"
+  },
+  {
+   "company": "Mighty Networks",
+   "ats": "greenhouse",
+   "slug": "mightynetworks"
+  },
+  {
+   "company": "FullStory",
+   "ats": "ashby",
+   "slug": "fullstory"
+  },
+  {
+   "company": "Amplitude",
+   "ats": "ashby",
+   "slug": "amplitude"
+  },
+  {
+   "company": "Mixpanel",
+   "ats": "greenhouse",
+   "slug": "mixpanel"
+  },
+  {
+   "company": "Pendo",
+   "ats": "greenhouse",
+   "slug": "pendo"
+  },
+  {
+   "company": "Gainsight",
+   "ats": "ashby",
+   "slug": "gainsight"
+  },
+  {
+   "company": "Vitally",
+   "ats": "ashby",
+   "slug": "vitally"
+  },
+  {
+   "company": "Plooto",
+   "ats": "lever",
+   "slug": "plooto"
+  },
+  {
+   "company": "Knix",
+   "ats": "lever",
+   "slug": "knix"
+  },
+  {
+   "company": "Kepler Communications",
+   "ats": "lever",
+   "slug": "kepler"
+  },
+  {
+   "company": "Newton Crypto",
+   "ats": "greenhouse",
+   "slug": "newton"
+  },
+  {
+   "company": "Kira Talent",
+   "ats": "ashby",
+   "slug": "kira"
+  },
+  {
+   "company": "Ninja Van",
+   "ats": "lever",
+   "slug": "ninjavan"
+  },
+  {
+   "company": "Doctor Anywhere",
+   "ats": "smartrecruiters",
+   "slug": "doctoranywhere"
+  },
+  {
+   "company": "Homage",
+   "ats": "teamtailor",
+   "slug": "homage"
+  },
+  {
+   "company": "Judo Bank",
+   "ats": "smartrecruiters",
+   "slug": "judobank"
+  },
+  {
+   "company": "Immutable",
+   "ats": "lever",
+   "slug": "immutable"
+  },
+  {
+   "company": "Relevance AI",
+   "ats": "ashby",
+   "slug": "relevanceai"
+  },
+  {
+   "company": "Lyrebird Health",
+   "ats": "ashby",
+   "slug": "lyrebird-health"
+  },
+  {
+   "company": "Carsales",
+   "ats": "smartrecruiters",
+   "slug": "carsales"
+  },
+  {
+   "company": "Airtasker",
+   "ats": "ashby",
+   "slug": "airtasker"
+  },
+  {
+   "company": "Prospa",
+   "ats": "greenhouse",
+   "slug": "prospa"
+  },
+  {
+   "company": "Octopus Deploy",
+   "ats": "greenhouse",
+   "slug": "octopusdeploy"
+  },
+  {
+   "company": "WiseTech Global",
+   "ats": "smartrecruiters",
+   "slug": "wisetechglobal"
+  },
+  {
+   "company": "Megaport",
+   "ats": "lever",
+   "slug": "megaport"
+  },
+  {
+   "company": "Dovetail",
+   "ats": "ashby",
+   "slug": "dovetail"
+  },
+  {
+   "company": "Who Gives A Crap",
+   "ats": "greenhouse",
+   "slug": "whogivesacrap"
+  },
+  {
+   "company": "Quantium",
+   "ats": "greenhouse",
+   "slug": "quantium"
+  },
+  {
+   "company": "Prezzee",
+   "ats": "greenhouse",
+   "slug": "prezzee"
+  },
+  {
+   "company": "Morse Micro",
+   "ats": "ashby",
+   "slug": "morse-micro"
+  },
+  {
+   "company": "Rocket Lab",
+   "ats": "greenhouse",
+   "slug": "rocketlab"
+  },
+  {
+   "company": "Pushpay",
+   "ats": "greenhouse",
+   "slug": "pushpay"
+  },
+  {
+   "company": "Halter",
+   "ats": "ashby",
+   "slug": "halter"
+  },
+  {
+   "company": "Tracksuit",
+   "ats": "ashby",
+   "slug": "tracksuit"
+  },
+  {
+   "company": "Timely",
+   "ats": "ashby",
+   "slug": "timely"
+  },
+  {
+   "company": "Partly",
+   "ats": "smartrecruiters",
+   "slug": "partly"
+  },
+  {
+   "company": "Crimson Education",
+   "ats": "teamtailor",
+   "slug": "crimsoneducation"
+  },
+  {
+   "company": "Sprout Solutions",
+   "ats": "teamtailor",
+   "slug": "sproutsolutions"
+  },
+  {
+   "company": "Xendit",
+   "ats": "greenhouse",
+   "slug": "xendit"
+  },
+  {
+   "company": "Alodokter",
+   "ats": "smartrecruiters",
+   "slug": "alodokter"
+  },
+  {
+   "company": "Sayurbox",
+   "ats": "smartrecruiters",
+   "slug": "sayurbox"
+  },
+  {
+   "company": "Flip",
+   "ats": "greenhouse",
+   "slug": "flip"
+  },
+  {
+   "company": "Stockbit",
+   "ats": "smartrecruiters",
+   "slug": "stockbit"
+  },
+  {
+   "company": "Sky Mavis",
+   "ats": "ashby",
+   "slug": "skymavis"
+  },
+  {
+   "company": "Be Group",
+   "ats": "smartrecruiters",
+   "slug": "begroup"
+  },
+  {
+   "company": "PayPay",
+   "ats": "greenhouse",
+   "slug": "paypay"
+  },
+  {
+   "company": "SmartHR",
+   "ats": "recruitee",
+   "slug": "smarthr"
+  },
+  {
+   "company": "Woven by Toyota",
+   "ats": "lever",
+   "slug": "woven-by-toyota"
+  },
+  {
+   "company": "Animoca Brands",
+   "ats": "lever",
+   "slug": "animocabrands"
+  },
+  {
+   "company": "Lalamove",
+   "ats": "lever",
+   "slug": "lalamove"
+  },
+  {
+   "company": "Bowtie",
+   "ats": "teamtailor",
+   "slug": "bowtie"
+  },
+  {
+   "company": "Allegro",
+   "ats": "smartrecruiters",
+   "slug": "allegro"
+  },
+  {
+   "company": "Docplanner",
+   "ats": "ashby",
+   "slug": "docplanner"
+  },
+  {
+   "company": "InPost",
+   "ats": "smartrecruiters",
+   "slug": "inpost"
+  },
+  {
+   "company": "CD PROJEKT RED",
+   "ats": "smartrecruiters",
+   "slug": "cdprojektred"
+  },
+  {
+   "company": "11 bit studios",
+   "ats": "recruitee",
+   "slug": "11bitstudios"
+  },
+  {
+   "company": "People Can Fly",
+   "ats": "smartrecruiters",
+   "slug": "peoplecanfly"
+  },
+  {
+   "company": "Silent Eight",
+   "ats": "teamtailor",
+   "slug": "silenteight"
+  },
+  {
+   "company": "Rohlik Group",
+   "ats": "ashby",
+   "slug": "rohlik"
+  },
+  {
+   "company": "Kiwi.com",
+   "ats": "ashby",
+   "slug": "kiwi-com"
+  },
+  {
+   "company": "Gen Digital",
+   "ats": "ashby",
+   "slug": "gen-digital"
+  },
+  {
+   "company": "JetBrains",
+   "ats": "greenhouse",
+   "slug": "jetbrains"
+  },
+  {
+   "company": "Warhorse Studios",
+   "ats": "breezy",
+   "slug": "warhorsestudios"
+  },
+  {
+   "company": "Make",
+   "ats": "greenhouse",
+   "slug": "make"
+  },
+  {
+   "company": "UiPath",
+   "ats": "ashby",
+   "slug": "uipath"
+  },
+  {
+   "company": "eMAG",
+   "ats": "greenhouse",
+   "slug": "emag"
+  },
+  {
+   "company": "Shapr3D",
+   "ats": "ashby",
+   "slug": "shapr3d"
+  },
+  {
+   "company": "SiteGround",
+   "ats": "lever",
+   "slug": "siteground"
+  },
+  {
+   "company": "Reface",
+   "ats": "breezy",
+   "slug": "reface"
+  },
+  {
+   "company": "Jooble",
+   "ats": "teamtailor",
+   "slug": "jooble"
+  },
+  {
+   "company": "Genesis",
+   "ats": "ashby",
+   "slug": "genesis"
+  },
+  {
+   "company": "N-iX",
+   "ats": "greenhouse",
+   "slug": "nix"
+  },
+  {
+   "company": "Nordeus",
+   "ats": "greenhouse",
+   "slug": "nordeus"
+  },
+  {
+   "company": "3Lateral",
+   "ats": "greenhouse",
+   "slug": "3lateral"
+  },
+  {
+   "company": "Nanobit",
+   "ats": "teamtailor",
+   "slug": "nanobit"
+  },
+  {
+   "company": "Microblink",
+   "ats": "greenhouse",
+   "slug": "microblink"
+  },
+  {
+   "company": "ReversingLabs",
+   "ats": "smartrecruiters",
+   "slug": "reversinglabs"
+  },
+  {
+   "company": "Endava",
+   "ats": "smartrecruiters",
+   "slug": "endava"
+  },
+  {
+   "company": "Software Mind",
+   "ats": "smartrecruiters",
+   "slug": "softwaremind"
+  },
+  {
+   "company": "Raisin",
+   "ats": "greenhouse",
+   "slug": "raisin"
+  },
+  {
+   "company": "SumUp",
+   "ats": "greenhouse",
+   "slug": "sumup"
+  },
+  {
+   "company": "Celonis",
+   "ats": "greenhouse",
+   "slug": "celonis"
+  },
+  {
+   "company": "Aleph Alpha",
+   "ats": "ashby",
+   "slug": "alephalpha"
+  },
+  {
+   "company": "Helsing",
+   "ats": "greenhouse",
+   "slug": "helsing"
+  },
+  {
+   "company": "Black Forest Labs",
+   "ats": "ashby",
+   "slug": "black-forest-labs"
+  },
+  {
+   "company": "Parloa",
+   "ats": "ashby",
+   "slug": "parloa"
+  },
+  {
+   "company": "Langdock",
+   "ats": "ashby",
+   "slug": "langdock"
+  },
+  {
+   "company": "GetYourGuide",
+   "ats": "ashby",
+   "slug": "getyourguide"
+  },
+  {
+   "company": "Delivery Hero",
+   "ats": "smartrecruiters",
+   "slug": "deliveryhero"
+  },
+  {
+   "company": "HelloFresh",
+   "ats": "greenhouse",
+   "slug": "hellofresh"
+  },
+  {
+   "company": "Flix",
+   "ats": "greenhouse",
+   "slug": "flix"
+  },
+  {
+   "company": "Auto1 Group",
+   "ats": "greenhouse",
+   "slug": "auto1group"
+  },
+  {
+   "company": "1Komma5°",
+   "ats": "teamtailor",
+   "slug": "1komma5"
+  },
+  {
+   "company": "Isar Aerospace",
+   "ats": "greenhouse",
+   "slug": "isaraerospace"
+  },
+  {
+   "company": "The Exploration Company",
+   "ats": "ashby",
+   "slug": "the-exploration-company"
+  },
+  {
+   "company": "Konux",
+   "ats": "greenhouse",
+   "slug": "konux"
+  },
+  {
+   "company": "NavVis",
+   "ats": "greenhouse",
+   "slug": "navvis"
+  },
+  {
+   "company": "Staffbase",
+   "ats": "greenhouse",
+   "slug": "staffbase"
+  },
+  {
+   "company": "MOIA",
+   "ats": "greenhouse",
+   "slug": "moia"
+  },
+  {
+   "company": "FREENOW",
+   "ats": "greenhouse",
+   "slug": "freenow"
+  },
+  {
+   "company": "Wunder Mobility",
+   "ats": "smartrecruiters",
+   "slug": "wundermobility"
+  },
+  {
+   "company": "trivago",
+   "ats": "greenhouse",
+   "slug": "trivago"
+  },
+  {
+   "company": "AutoScout24",
+   "ats": "greenhouse",
+   "slug": "autoscout24"
+  },
+  {
+   "company": "ImmoScout24",
+   "ats": "greenhouse",
+   "slug": "immoscout24"
+  },
+  {
+   "company": "Billie",
+   "ats": "ashby",
+   "slug": "billie"
+  },
+  {
+   "company": "Pliant",
+   "ats": "ashby",
+   "slug": "pliant"
+  },
+  {
+   "company": "Bitpanda",
+   "ats": "greenhouse",
+   "slug": "bitpanda"
+  },
+  {
+   "company": "GoStudent",
+   "ats": "greenhouse",
+   "slug": "gostudent"
+  },
+  {
+   "company": "refurbed",
+   "ats": "greenhouse",
+   "slug": "refurbed"
+  },
+  {
+   "company": "Storyblok",
+   "ats": "greenhouse",
+   "slug": "storyblok"
+  },
+  {
+   "company": "PlanRadar",
+   "ats": "greenhouse",
+   "slug": "planradar"
+  },
+  {
+   "company": "Eversports",
+   "ats": "greenhouse",
+   "slug": "eversports"
+  },
+  {
+   "company": "Bitmovin",
+   "ats": "greenhouse",
+   "slug": "bitmovin"
+  },
+  {
+   "company": "Scandit",
+   "ats": "greenhouse",
+   "slug": "scandit"
+  },
+  {
+   "company": "Nexthink",
+   "ats": "smartrecruiters",
+   "slug": "nexthink"
+  },
+  {
+   "company": "Climeworks",
+   "ats": "recruitee",
+   "slug": "climeworks"
+  },
+  {
+   "company": "ANYbotics",
+   "ats": "lever",
+   "slug": "anybotics"
+  },
+  {
+   "company": "Ledgy",
+   "ats": "greenhouse",
+   "slug": "ledgy"
+  },
+  {
+   "company": "Frontify",
+   "ats": "ashby",
+   "slug": "frontify"
+  },
+  {
+   "company": "Proton",
+   "ats": "greenhouse",
+   "slug": "proton"
+  },
+  {
+   "company": "Doodle",
+   "ats": "teamtailor",
+   "slug": "doodle"
+  },
+  {
+   "company": "TeamViewer",
+   "ats": "teamtailor",
+   "slug": "teamviewer"
+  },
+  {
+   "company": "Kaia Health",
+   "ats": "smartrecruiters",
+   "slug": "kaiahealth"
+  },
+  {
+   "company": "Avi Medical",
+   "ats": "greenhouse",
+   "slug": "avimedical"
+  },
+  {
+   "company": "Ostrom",
+   "ats": "ashby",
+   "slug": "ostrom"
+  },
+  {
+   "company": "commercetools",
+   "ats": "greenhouse",
+   "slug": "commercetools"
+  },
+  {
+   "company": "Upvest",
+   "ats": "ashby",
+   "slug": "upvest"
+  },
+  {
+   "company": "lemon.markets",
+   "ats": "ashby",
+   "slug": "lemon-markets"
+  },
+  {
+   "company": "tonies",
+   "ats": "ashby",
+   "slug": "tonies"
+  },
+  {
+   "company": "Home24",
+   "ats": "smartrecruiters",
+   "slug": "home24"
+  },
+  {
+   "company": "Holidu",
+   "ats": "ashby",
+   "slug": "holidu"
+  },
+  {
+   "company": "Blacklane",
+   "ats": "greenhouse",
+   "slug": "blacklane"
+  },
+  {
+   "company": "Uberall",
+   "ats": "ashby",
+   "slug": "uberall"
+  },
+  {
+   "company": "Instagrid",
+   "ats": "recruitee",
+   "slug": "instagrid"
+  },
+  {
+   "company": "Vay",
+   "ats": "greenhouse",
+   "slug": "vay"
+  },
+  {
+   "company": "Marvel Fusion",
+   "ats": "greenhouse",
+   "slug": "marvelfusion"
+  },
+  {
+   "company": "Proxima Fusion",
+   "ats": "ashby",
+   "slug": "proxima-fusion"
+  },
+  {
+   "company": "Wooga",
+   "ats": "greenhouse",
+   "slug": "wooga"
+  },
+  {
+   "company": "Goodgame Studios",
+   "ats": "teamtailor",
+   "slug": "goodgamestudios"
+  },
+  {
+   "company": "Crytek",
+   "ats": "lever",
+   "slug": "crytek"
+  },
+  {
+   "company": "Kolibri Games",
+   "ats": "lever",
+   "slug": "kolibrigames"
+  },
+  {
+   "company": "Grover",
+   "ats": "greenhouse",
+   "slug": "grover"
+  },
+  {
+   "company": "Payrails",
+   "ats": "ashby",
+   "slug": "payrails"
+  },
+  {
+   "company": "Seven Senders",
+   "ats": "smartrecruiters",
+   "slug": "sevensenders"
+  },
+  {
+   "company": "Zenjob",
+   "ats": "ashby",
+   "slug": "zenjob"
+  },
+  {
+   "company": "Stepstone",
+   "ats": "greenhouse",
+   "slug": "stepstone"
+  },
+  {
+   "company": "Kununu",
+   "ats": "greenhouse",
+   "slug": "kununu"
+  },
+  {
+   "company": "IDnow",
+   "ats": "greenhouse",
+   "slug": "idnow"
+  },
+  {
+   "company": "Doctolib",
+   "ats": "ashby",
+   "slug": "doctolib"
+  },
+  {
+   "company": "Back Market",
+   "ats": "ashby",
+   "slug": "backmarket"
+  },
+  {
+   "company": "Contentsquare",
+   "ats": "lever",
+   "slug": "contentsquare"
+  },
+  {
+   "company": "Dataiku",
+   "ats": "greenhouse",
+   "slug": "dataiku"
+  },
+  {
+   "company": "Ledger",
+   "ats": "ashby",
+   "slug": "ledger"
+  },
+  {
+   "company": "PayFit",
+   "ats": "teamtailor",
+   "slug": "payfit"
+  },
+  {
+   "company": "Pennylane",
+   "ats": "ashby",
+   "slug": "pennylane"
+  },
+  {
+   "company": "Ankorstore",
+   "ats": "ashby",
+   "slug": "ankorstore"
+  },
+  {
+   "company": "Vestiaire Collective",
+   "ats": "lever",
+   "slug": "vestiairecollective"
+  },
+  {
+   "company": "Sorare",
+   "ats": "ashby",
+   "slug": "sorare"
+  },
+  {
+   "company": "Voodoo",
+   "ats": "ashby",
+   "slug": "voodoo"
+  },
+  {
+   "company": "Ankama",
+   "ats": "teamtailor",
+   "slug": "ankama"
+  },
+  {
+   "company": "Deezer",
+   "ats": "teamtailor",
+   "slug": "deezer"
+  },
+  {
+   "company": "Algolia",
+   "ats": "greenhouse",
+   "slug": "algolia"
+  },
+  {
+   "company": "Agicap",
+   "ats": "lever",
+   "slug": "agicap"
+  },
+  {
+   "company": "Welcome to the Jungle",
+   "ats": "teamtailor",
+   "slug": "welcometothejungle"
+  },
+  {
+   "company": "Doctrine",
+   "ats": "lever",
+   "slug": "doctrine"
+  },
+  {
+   "company": "Ornikar",
+   "ats": "teamtailor",
+   "slug": "ornikar"
+  },
+  {
+   "company": "Shift Technology",
+   "ats": "greenhouse",
+   "slug": "shifttechnology"
+  },
+  {
+   "company": "Younited",
+   "ats": "lever",
+   "slug": "younited"
+  },
+  {
+   "company": "Botify",
+   "ats": "teamtailor",
+   "slug": "botify"
+  },
+  {
+   "company": "Mirakl",
+   "ats": "greenhouse",
+   "slug": "mirakl"
+  },
+  {
+   "company": "PayPlug",
+   "ats": "teamtailor",
+   "slug": "payplug"
+  },
+  {
+   "company": "Pigment",
+   "ats": "lever",
+   "slug": "pigment"
+  },
+  {
+   "company": "Photoroom",
+   "ats": "ashby",
+   "slug": "photoroom"
+  },
+  {
+   "company": "H Company",
+   "ats": "ashby",
+   "slug": "hcompany"
+  },
+  {
+   "company": "Heetch",
+   "ats": "lever",
+   "slug": "heetch"
+  },
+  {
+   "company": "Yousign",
+   "ats": "teamtailor",
+   "slug": "yousign"
+  },
+  {
+   "company": "PlayPlay",
+   "ats": "teamtailor",
+   "slug": "playplay"
+  },
+  {
+   "company": "Didomi",
+   "ats": "lever",
+   "slug": "didomi"
+  },
+  {
+   "company": "Livestorm",
+   "ats": "recruitee",
+   "slug": "livestorm"
+  },
+  {
+   "company": "Matera",
+   "ats": "recruitee",
+   "slug": "matera"
+  },
+  {
+   "company": "360Learning",
+   "ats": "lever",
+   "slug": "360learning"
+  },
+  {
+   "company": "Believe",
+   "ats": "smartrecruiters",
+   "slug": "believe"
+  },
+  {
+   "company": "Sunday",
+   "ats": "ashby",
+   "slug": "sunday"
+  },
+  {
+   "company": "EcoVadis",
+   "ats": "smartrecruiters",
+   "slug": "ecovadis"
+  },
+  {
+   "company": "Verkor",
+   "ats": "lever",
+   "slug": "verkor"
+  },
+  {
+   "company": "Descartes Underwriting",
+   "ats": "teamtailor",
+   "slug": "descartesunderwriting"
+  },
+  {
+   "company": "Pasqal",
+   "ats": "teamtailor",
+   "slug": "pasqal"
+  },
+  {
+   "company": "Alice & Bob",
+   "ats": "lever",
+   "slug": "alice-bob"
+  },
+  {
+   "company": "Ivalua",
+   "ats": "greenhouse",
+   "slug": "ivalua"
+  },
+  {
+   "company": "Mollie",
+   "ats": "ashby",
+   "slug": "mollie"
+  },
+  {
+   "company": "Picnic",
+   "ats": "smartrecruiters",
+   "slug": "picnic"
+  },
+  {
+   "company": "Bird",
+   "ats": "greenhouse",
+   "slug": "bird"
+  },
+  {
+   "company": "Catawiki",
+   "ats": "greenhouse",
+   "slug": "catawiki"
+  },
+  {
+   "company": "Elastic",
+   "ats": "greenhouse",
+   "slug": "elastic"
+  },
+  {
+   "company": "Bitvavo",
+   "ats": "ashby",
+   "slug": "bitvavo"
+  },
+  {
+   "company": "Sendcloud",
+   "ats": "teamtailor",
+   "slug": "sendcloud"
+  },
+  {
+   "company": "Fastned",
+   "ats": "recruitee",
+   "slug": "fastned"
+  },
+  {
+   "company": "Polarsteps",
+   "ats": "ashby",
+   "slug": "polarsteps"
+  },
+  {
+   "company": "Coolblue",
+   "ats": "smartrecruiters",
+   "slug": "coolblue"
+  },
+  {
+   "company": "Wehkamp",
+   "ats": "smartrecruiters",
+   "slug": "wehkamp"
+  },
+  {
+   "company": "Tony's Chocolonely",
+   "ats": "recruitee",
+   "slug": "tonyschocolonely"
+  },
+  {
+   "company": "Mendix",
+   "ats": "lever",
+   "slug": "mendix"
+  },
+  {
+   "company": "Channable",
+   "ats": "recruitee",
+   "slug": "channable"
+  },
+  {
+   "company": "Finom",
+   "ats": "greenhouse",
+   "slug": "finom"
+  },
+  {
+   "company": "Effectory",
+   "ats": "recruitee",
+   "slug": "effectory"
+  },
+  {
+   "company": "Lansweeper",
+   "ats": "recruitee",
+   "slug": "lansweeper"
+  },
+  {
+   "company": "Cabify",
+   "ats": "greenhouse",
+   "slug": "cabify"
+  },
+  {
+   "company": "Wallapop",
+   "ats": "greenhouse",
+   "slug": "wallapop"
+  },
+  {
+   "company": "Jobandtalent",
+   "ats": "lever",
+   "slug": "jobandtalent"
+  },
+  {
+   "company": "Typeform",
+   "ats": "greenhouse",
+   "slug": "typeform"
+  },
+  {
+   "company": "idealista",
+   "ats": "teamtailor",
+   "slug": "idealista"
+  },
+  {
+   "company": "Holded",
+   "ats": "recruitee",
+   "slug": "holded"
+  },
+  {
+   "company": "Seedtag",
+   "ats": "teamtailor",
+   "slug": "seedtag"
+  },
+  {
+   "company": "Lodgify",
+   "ats": "lever",
+   "slug": "lodgify"
+  },
+  {
+   "company": "Kave Home",
+   "ats": "teamtailor",
+   "slug": "kavehome"
+  },
+  {
+   "company": "Multiverse Computing",
+   "ats": "teamtailor",
+   "slug": "multiversecomputing"
+  },
+  {
+   "company": "Infraspeak",
+   "ats": "teamtailor",
+   "slug": "infraspeak"
+  },
+  {
+   "company": "Coverflex",
+   "ats": "teamtailor",
+   "slug": "coverflex"
+  },
+  {
+   "company": "Sensei Wellness",
+   "ats": "greenhouse",
+   "slug": "sensei"
+  },
+  {
+   "company": "Indie Campers",
+   "ats": "greenhouse",
+   "slug": "indiecampers"
+  },
+  {
+   "company": "Satispay",
+   "ats": "ashby",
+   "slug": "satispay"
+  },
+  {
+   "company": "Musixmatch",
+   "ats": "lever",
+   "slug": "musixmatch"
+  },
+  {
+   "company": "Lingokids",
+   "ats": "teamtailor",
+   "slug": "lingokids"
+  },
+  {
+   "company": "Nuvolar",
+   "ats": "greenhouse",
+   "slug": "nuvolar"
+  },
+  {
+   "company": "Turtlemint",
+   "ats": "smartrecruiters",
+   "slug": "turtlemint"
+  },
+  {
+   "company": "HighRadius",
+   "ats": "greenhouse",
+   "slug": "highradius"
+  },
+  {
+   "company": "LEAD Group",
+   "ats": "teamtailor",
+   "slug": "lead"
+  },
+  {
+   "company": "Newton School",
+   "ats": "smartrecruiters",
+   "slug": "newtonschool"
+  },
+  {
+   "company": "InMobi",
+   "ats": "greenhouse",
+   "slug": "inmobi"
+  },
+  {
+   "company": "Glance",
+   "ats": "greenhouse",
+   "slug": "glance"
+  },
+  {
+   "company": "Vegrow",
+   "ats": "smartrecruiters",
+   "slug": "vegrow"
+  },
+  {
+   "company": "Rebel Foods",
+   "ats": "smartrecruiters",
+   "slug": "rebelfoods"
+  },
+  {
+   "company": "Bounce",
+   "ats": "ashby",
+   "slug": "bounce"
+  },
+  {
+   "company": "Polygon Labs",
+   "ats": "ashby",
+   "slug": "polygon-labs"
+  },
+  {
+   "company": "Sigmoid",
+   "ats": "greenhouse",
+   "slug": "sigmoid"
+  },
+  {
+   "company": "SpotDraft",
+   "ats": "ashby",
+   "slug": "spotdraft"
+  },
+  {
+   "company": "Bluestone Physician Services",
+   "ats": "greenhouse",
+   "slug": "bluestone"
+  },
+  {
+   "company": "Rubrik",
+   "ats": "greenhouse",
+   "slug": "rubrik"
+  },
+  {
+   "company": "Zscaler",
+   "ats": "greenhouse",
+   "slug": "zscaler"
+  },
+  {
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks"
+  },
+  {
+   "company": "Sahaj Software",
+   "ats": "greenhouse",
+   "slug": "sahajsoftware"
+  },
+  {
+   "company": "Thoughtworks",
+   "ats": "ashby",
+   "slug": "thoughtworks"
+  },
+  {
+   "company": "Nubank",
+   "ats": "ashby",
+   "slug": "nubank"
+  },
+  {
+   "company": "Inter&Co",
+   "ats": "smartrecruiters",
+   "slug": "interco"
+  },
+  {
+   "company": "C6 Bank",
+   "ats": "greenhouse",
+   "slug": "c6bank"
+  },
+  {
+   "company": "Stone",
+   "ats": "greenhouse",
+   "slug": "stone"
+  },
+  {
+   "company": "EBANX",
+   "ats": "greenhouse",
+   "slug": "ebanx"
+  },
+  {
+   "company": "QuintoAndar",
+   "ats": "greenhouse",
+   "slug": "quintoandar"
+  },
+  {
+   "company": "VTEX",
+   "ats": "greenhouse",
+   "slug": "vtex"
+  },
+  {
+   "company": "Wildlife Studios",
+   "ats": "greenhouse",
+   "slug": "wildlifestudios"
+  },
+  {
+   "company": "RD Station",
+   "ats": "greenhouse",
+   "slug": "rdstation"
+  },
+  {
+   "company": "Blip",
+   "ats": "greenhouse",
+   "slug": "blip"
+  },
+  {
+   "company": "Warren",
+   "ats": "ashby",
+   "slug": "warren"
+  },
+  {
+   "company": "XP Inc",
+   "ats": "greenhouse",
+   "slug": "xpinc"
+  },
+  {
+   "company": "Jusbrasil",
+   "ats": "greenhouse",
+   "slug": "jusbrasil"
+  },
+  {
+   "company": "Clara",
+   "ats": "greenhouse",
+   "slug": "clara"
+  },
+  {
+   "company": "Kueski",
+   "ats": "ashby",
+   "slug": "kueski"
+  },
+  {
+   "company": "Covalto",
+   "ats": "teamtailor",
+   "slug": "covalto"
+  },
+  {
+   "company": "Fintual",
+   "ats": "lever",
+   "slug": "fintual"
+  },
+  {
+   "company": "Bold",
+   "ats": "greenhouse",
+   "slug": "bold"
+  },
+  {
+   "company": "Despegar",
+   "ats": "lever",
+   "slug": "despegar"
+  },
+  {
+   "company": "Betterfly",
+   "ats": "teamtailor",
+   "slug": "betterfly"
+  },
+  {
+   "company": "Xepelin",
+   "ats": "lever",
+   "slug": "xepelin"
+  },
+  {
+   "company": "Global66",
+   "ats": "teamtailor",
+   "slug": "global66"
+  },
+  {
+   "company": "Banco Pan",
+   "ats": "greenhouse",
+   "slug": "bancopan"
+  },
+  {
+   "company": "Getnet",
+   "ats": "greenhouse",
+   "slug": "getnet"
+  },
+  {
+   "company": "Aleph Group",
+   "ats": "ashby",
+   "slug": "aleph"
+  },
+  {
+   "company": "Cumplo",
+   "ats": "breezy",
+   "slug": "cumplo"
+  },
+  {
+   "company": "Simetrik",
+   "ats": "ashby",
+   "slug": "simetrik"
+  },
+  {
+   "company": "Careem",
+   "ats": "greenhouse",
+   "slug": "careem"
+  },
+  {
+   "company": "Property Finder",
+   "ats": "teamtailor",
+   "slug": "propertyfinder"
+  },
+  {
+   "company": "Dubizzle Group",
+   "ats": "teamtailor",
+   "slug": "dubizzle"
+  },
+  {
+   "company": "Bybit",
+   "ats": "greenhouse",
+   "slug": "bybit"
+  },
+  {
+   "company": "Tamara",
+   "ats": "greenhouse",
+   "slug": "tamara"
+  },
+  {
+   "company": "Fiverr",
+   "ats": "smartrecruiters",
+   "slug": "fiverr"
+  },
+  {
+   "company": "Riskified",
+   "ats": "greenhouse",
+   "slug": "riskified"
+  },
+  {
+   "company": "Forter",
+   "ats": "greenhouse",
+   "slug": "forter"
+  },
+  {
+   "company": "Taboola",
+   "ats": "greenhouse",
+   "slug": "taboola"
+  },
+  {
+   "company": "Similarweb",
+   "ats": "greenhouse",
+   "slug": "similarweb"
+  },
+  {
+   "company": "Cato Networks",
+   "ats": "greenhouse",
+   "slug": "catonetworks"
+  },
+  {
+   "company": "Transmit Security",
+   "ats": "greenhouse",
+   "slug": "transmitsecurity"
+  },
+  {
+   "company": "Pagaya",
+   "ats": "greenhouse",
+   "slug": "pagaya"
+  },
+  {
+   "company": "AppsFlyer",
+   "ats": "greenhouse",
+   "slug": "appsflyer"
+  },
+  {
+   "company": "Via",
+   "ats": "greenhouse",
+   "slug": "via"
+  },
+  {
+   "company": "Orca Security",
+   "ats": "greenhouse",
+   "slug": "orcasecurity"
+  },
+  {
+   "company": "Axonius",
+   "ats": "greenhouse",
+   "slug": "axonius"
+  },
+  {
+   "company": "Island",
+   "ats": "greenhouse",
+   "slug": "island"
+  },
+  {
+   "company": "Paystack",
+   "ats": "teamtailor",
+   "slug": "paystack"
+  },
+  {
+   "company": "Moniepoint",
+   "ats": "greenhouse",
+   "slug": "moniepoint"
+  },
+  {
+   "company": "Bamboo",
+   "ats": "teamtailor",
+   "slug": "bamboo"
+  },
+  {
+   "company": "Apollo Agriculture",
+   "ats": "lever",
+   "slug": "apolloagriculture"
+  },
+  {
+   "company": "Luno",
+   "ats": "greenhouse",
+   "slug": "luno"
+  },
+  {
+   "company": "Entersekt",
+   "ats": "greenhouse",
+   "slug": "entersekt"
+  },
+  {
+   "company": "Mukuru",
+   "ats": "breezy",
+   "slug": "mukuru"
+  },
+  {
+   "company": "OfferZen",
+   "ats": "greenhouse",
+   "slug": "offerzen"
+  },
+  {
+   "company": "Brimore",
+   "ats": "smartrecruiters",
+   "slug": "brimore"
+  },
+  {
+   "company": "Mumzworld",
+   "ats": "teamtailor",
+   "slug": "mumzworld"
+  },
+  {
+   "company": "Namshi",
+   "ats": "smartrecruiters",
+   "slug": "namshi"
+  },
+  {
+   "company": "Jumia",
+   "ats": "greenhouse",
+   "slug": "jumia"
+  },
+  {
+   "company": "Paradox Interactive",
+   "ats": "teamtailor",
+   "slug": "paradox-interactive"
+  },
+  {
+   "company": "Embark Studios",
+   "ats": "teamtailor",
+   "slug": "embarkstudios"
+  },
+  {
+   "company": "Epidemic Sound",
+   "ats": "ashby",
+   "slug": "epidemic-sound"
+  },
+  {
+   "company": "Trustly",
+   "ats": "ashby",
+   "slug": "trustly"
+  },
+  {
+   "company": "Trustpilot",
+   "ats": "greenhouse",
+   "slug": "trustpilot"
+  },
+  {
+   "company": "Templafy",
+   "ats": "teamtailor",
+   "slug": "templafy"
+  },
+  {
+   "company": "Queue-it",
+   "ats": "teamtailor",
+   "slug": "queueit"
+  },
+  {
+   "company": "Truecaller",
+   "ats": "greenhouse",
+   "slug": "truecaller"
+  },
+  {
+   "company": "Mentimeter",
+   "ats": "greenhouse",
+   "slug": "mentimeter"
+  },
+  {
+   "company": "Storytel",
+   "ats": "teamtailor",
+   "slug": "storytel"
+  },
+  {
+   "company": "Bambuser",
+   "ats": "teamtailor",
+   "slug": "bambuser"
+  },
+  {
+   "company": "Detectify",
+   "ats": "teamtailor",
+   "slug": "detectify"
+  },
+  {
+   "company": "Hemnet",
+   "ats": "teamtailor",
+   "slug": "hemnet"
+  },
+  {
+   "company": "Polestar",
+   "ats": "teamtailor",
+   "slug": "polestar"
+  },
+  {
+   "company": "Stegra",
+   "ats": "teamtailor",
+   "slug": "stegra"
+  },
+  {
+   "company": "Neko Health",
+   "ats": "ashby",
+   "slug": "neko-health"
+  },
+  {
+   "company": "Lovable",
+   "ats": "greenhouse",
+   "slug": "lovable"
+  },
+  {
+   "company": "Legora",
+   "ats": "ashby",
+   "slug": "legora"
+  },
+  {
+   "company": "Kognity",
+   "ats": "ashby",
+   "slug": "kognity"
+  },
+  {
+   "company": "Anyfin",
+   "ats": "teamtailor",
+   "slug": "anyfin"
+  },
+  {
+   "company": "Instabee",
+   "ats": "teamtailor",
+   "slug": "instabee"
+  },
+  {
+   "company": "Mathem",
+   "ats": "teamtailor",
+   "slug": "mathem"
+  },
+  {
+   "company": "Natural Cycles",
+   "ats": "teamtailor",
+   "slug": "naturalcycles"
+  },
+  {
+   "company": "Alva Labs",
+   "ats": "smartrecruiters",
+   "slug": "alvalabs"
+  },
+  {
+   "company": "Funnel",
+   "ats": "teamtailor",
+   "slug": "funnel"
+  },
+  {
+   "company": "Sellpy",
+   "ats": "teamtailor",
+   "slug": "sellpy"
+  },
+  {
+   "company": "Hedvig",
+   "ats": "teamtailor",
+   "slug": "hedvig"
+  },
+  {
+   "company": "Fishbrain",
+   "ats": "teamtailor",
+   "slug": "fishbrain"
+  },
+  {
+   "company": "Avalanche Studios",
+   "ats": "lever",
+   "slug": "avalanchestudios"
+  },
+  {
+   "company": "Fatshark",
+   "ats": "teamtailor",
+   "slug": "fatshark"
+  },
+  {
+   "company": "Tibber",
+   "ats": "teamtailor",
+   "slug": "tibber"
+  },
+  {
+   "company": "Cognite",
+   "ats": "greenhouse",
+   "slug": "cognite"
+  },
+  {
+   "company": "reMarkable",
+   "ats": "teamtailor",
+   "slug": "remarkable"
+  },
+  {
+   "company": "Gelato",
+   "ats": "ashby",
+   "slug": "gelato"
+  },
+  {
+   "company": "Schibsted",
+   "ats": "teamtailor",
+   "slug": "schibsted"
+  },
+  {
+   "company": "Veo Technologies",
+   "ats": "lever",
+   "slug": "veo"
+  },
+  {
+   "company": "Tactile Games",
+   "ats": "greenhouse",
+   "slug": "tactilegames"
+  },
+  {
+   "company": "Sitecore",
+   "ats": "ashby",
+   "slug": "sitecore"
+  },
+  {
+   "company": "Supercell",
+   "ats": "ashby",
+   "slug": "supercell"
+  },
+  {
+   "company": "Wolt",
+   "ats": "greenhouse",
+   "slug": "wolt"
+  },
+  {
+   "company": "Oura",
+   "ats": "greenhouse",
+   "slug": "oura"
+  },
+  {
+   "company": "Smartly.io",
+   "ats": "greenhouse",
+   "slug": "smartlyio"
+  },
+  {
+   "company": "Yousician",
+   "ats": "greenhouse",
+   "slug": "yousician"
+  },
+  {
+   "company": "Housemarque",
+   "ats": "greenhouse",
+   "slug": "housemarque"
+  },
+  {
+   "company": "Veriff",
+   "ats": "greenhouse",
+   "slug": "veriff"
+  },
+  {
+   "company": "Starship Technologies",
+   "ats": "teamtailor",
+   "slug": "starship"
+  },
+  {
+   "company": "Lightyear",
+   "ats": "teamtailor",
+   "slug": "lightyear"
+  },
+  {
+   "company": "Testlio",
+   "ats": "greenhouse",
+   "slug": "testlio"
+  },
+  {
+   "company": "Inbank",
+   "ats": "greenhouse",
+   "slug": "inbank"
+  },
+  {
+   "company": "Nord Security",
+   "ats": "ashby",
+   "slug": "nord-security"
+  },
+  {
+   "company": "Hostinger",
+   "ats": "ashby",
+   "slug": "hostinger"
+  },
+  {
+   "company": "Omnisend",
+   "ats": "lever",
+   "slug": "omnisend"
+  },
+  {
+   "company": "PVcase",
+   "ats": "recruitee",
+   "slug": "pvcase"
+  },
+  {
+   "company": "Surfshark",
+   "ats": "ashby",
+   "slug": "surfshark"
+  },
+  {
+   "company": "Lokalise",
+   "ats": "greenhouse",
+   "slug": "lokalise"
+  },
+  {
+   "company": "Mintos",
+   "ats": "teamtailor",
+   "slug": "mintos"
+  },
+  {
+   "company": "Bannerflow",
+   "ats": "teamtailor",
+   "slug": "bannerflow"
+  },
+  {
+   "company": "Northmill",
+   "ats": "teamtailor",
+   "slug": "northmill"
+  },
+  {
+   "company": "Paysend",
+   "ats": "teamtailor",
+   "slug": "paysend"
+  },
+  {
+   "company": "YuLife",
+   "ats": "teamtailor",
+   "slug": "yulife"
+  },
+  {
+   "company": "Creditspring",
+   "ats": "teamtailor",
+   "slug": "creditspring"
+  },
+  {
+   "company": "OneDome",
+   "ats": "breezy",
+   "slug": "onedome"
+  },
+  {
+   "company": "Hargreaves Lansdown",
+   "ats": "ashby",
+   "slug": "hargreaves-lansdown"
+  },
+  {
+   "company": "Farfetch",
+   "ats": "lever",
+   "slug": "farfetch"
+  },
+  {
+   "company": "Trainline",
+   "ats": "ashby",
+   "slug": "trainline"
+  },
+  {
+   "company": "Graphcore",
+   "ats": "greenhouse",
+   "slug": "graphcore"
+  },
+  {
+   "company": "Stability AI",
+   "ats": "greenhouse",
+   "slug": "stabilityai"
+  },
+  {
+   "company": "PolyAI",
+   "ats": "greenhouse",
+   "slug": "polyai"
+  },
+  {
+   "company": "Tractable",
+   "ats": "ashby",
+   "slug": "tractable"
+  },
+  {
+   "company": "Behavox",
+   "ats": "greenhouse",
+   "slug": "behavox"
+  },
+  {
+   "company": "Signal AI",
+   "ats": "ashby",
+   "slug": "signal-ai"
+  },
+  {
+   "company": "Improbable",
+   "ats": "ashby",
+   "slug": "improbable"
+  },
+  {
+   "company": "Hadean",
+   "ats": "teamtailor",
+   "slug": "hadean"
+  },
+  {
+   "company": "Ohme",
+   "ats": "greenhouse",
+   "slug": "ohme"
+  },
+  {
+   "company": "Matillion",
+   "ats": "lever",
+   "slug": "matillion"
+  },
+  {
+   "company": "Sophos",
+   "ats": "ashby",
+   "slug": "sophos"
+  },
+  {
+   "company": "NCC",
+   "ats": "smartrecruiters",
+   "slug": "ncc"
+  },
+  {
+   "company": "Immersive Labs",
+   "ats": "ashby",
+   "slug": "immersivelabs"
+  },
+  {
+   "company": "Form3",
+   "ats": "greenhouse",
+   "slug": "form3"
+  },
+  {
+   "company": "Ecommpay",
+   "ats": "teamtailor",
+   "slug": "ecommpay"
+  },
+  {
+   "company": "Dojo",
+   "ats": "greenhouse",
+   "slug": "dojo"
+  },
+  {
+   "company": "CoinShares",
+   "ats": "teamtailor",
+   "slug": "coinshares"
+  },
+  {
+   "company": "Crowdcube",
+   "ats": "teamtailor",
+   "slug": "crowdcube"
+  },
+  {
+   "company": "Superscript",
+   "ats": "teamtailor",
+   "slug": "superscript"
+  },
+  {
+   "company": "Isomorphic Labs",
+   "ats": "greenhouse",
+   "slug": "isomorphiclabs"
+  },
+  {
+   "company": "hyperexponential",
+   "ats": "ashby",
+   "slug": "hyperexponential"
+  },
+  {
+   "company": "PhysicsX",
+   "ats": "greenhouse",
+   "slug": "physicsx"
+  },
+  {
+   "company": "Fluidstack",
+   "ats": "ashby",
+   "slug": "fluidstack"
+  },
+  {
+   "company": "CuspAI",
+   "ats": "ashby",
+   "slug": "cuspai"
+  },
+  {
+   "company": "Octopus Money",
+   "ats": "greenhouse",
+   "slug": "octopusmoney"
+  },
+  {
+   "company": "LearnUpon",
+   "ats": "greenhouse",
+   "slug": "learnupon"
+  },
+  {
+   "company": "CarTrawler",
+   "ats": "lever",
+   "slug": "cartrawler"
+  },
+  {
+   "company": "Equals Money",
+   "ats": "recruitee",
+   "slug": "equalsmoney"
+  },
+  {
+   "company": "Hastee",
+   "ats": "smartrecruiters",
+   "slug": "hastee"
+  },
+  {
+   "company": "Duffel",
+   "ats": "ashby",
+   "slug": "duffel"
+  },
+  {
+   "company": "Nested",
+   "ats": "teamtailor",
+   "slug": "nested"
+  },
+  {
+   "company": "Goodlord",
+   "ats": "ashby",
+   "slug": "goodlord"
+  },
+  {
+   "company": "Plentific",
+   "ats": "ashby",
+   "slug": "plentific"
+  },
+  {
+   "company": "Smart Pension",
+   "ats": "teamtailor",
+   "slug": "smartpension"
+  },
+  {
+   "company": "Yonder",
+   "ats": "teamtailor",
+   "slug": "yonder"
+  },
+  {
+   "company": "Limbic",
+   "ats": "ashby",
+   "slug": "limbic"
+  },
+  {
+   "company": "Riverlane",
+   "ats": "greenhouse",
+   "slug": "riverlane"
+  },
+  {
+   "company": "Attest",
+   "ats": "teamtailor",
+   "slug": "attest"
+  },
+  {
+   "company": "Entain",
+   "ats": "smartrecruiters",
+   "slug": "entain"
+  },
+  {
+   "company": "Genius Sports",
+   "ats": "greenhouse",
+   "slug": "geniussports"
+  },
+  {
+   "company": "Playtech",
+   "ats": "smartrecruiters",
+   "slug": "playtech"
+  },
+  {
+   "company": "Akur8",
+   "ats": "ashby",
+   "slug": "akur8"
+  },
+  {
+   "company": "Apify",
+   "ats": "ashby",
+   "slug": "apify"
+  },
+  {
+   "company": "Arco Educação",
+   "ats": "greenhouse",
+   "slug": "arcoeducacao"
+  },
+  {
+   "company": "Armis",
+   "ats": "smartrecruiters",
+   "slug": "armis"
+  },
+  {
+   "company": "ASOS",
+   "ats": "smartrecruiters",
+   "slug": "asos"
+  },
+  {
+   "company": "Atlan",
+   "ats": "ashby",
+   "slug": "atlan"
+  },
+  {
+   "company": "Belvo",
+   "ats": "ashby",
+   "slug": "belvo"
+  },
+  {
+   "company": "BlaBlaCar",
+   "ats": "lever",
+   "slug": "blablacar"
+  },
+  {
+   "company": "Brevo",
+   "ats": "lever",
+   "slug": "brevo"
+  },
+  {
+   "company": "Buena",
+   "ats": "ashby",
+   "slug": "buena"
+  },
+  {
+   "company": "Canva",
+   "ats": "smartrecruiters",
+   "slug": "canva"
+  },
+  {
+   "company": "Chaos",
+   "ats": "recruitee",
+   "slug": "chaos"
+  },
+  {
+   "company": "Chip",
+   "ats": "teamtailor",
+   "slug": "chip"
+  },
+  {
+   "company": "Corti",
+   "ats": "ashby",
+   "slug": "corti"
+  },
+  {
+   "company": "CRED",
+   "ats": "lever",
+   "slug": "cred"
+  },
+  {
+   "company": "DeepL",
+   "ats": "ashby",
+   "slug": "deepl"
+  },
+  {
+   "company": "Eneba",
+   "ats": "ashby",
+   "slug": "eneba"
+  },
+  {
+   "company": "FINN",
+   "ats": "lever",
+   "slug": "finn"
+  },
+  {
+   "company": "Flock",
+   "ats": "ashby",
+   "slug": "flock"
+  },
+  {
+   "company": "Forto",
+   "ats": "ashby",
+   "slug": "forto"
+  },
+  {
+   "company": "Glia",
+   "ats": "ashby",
+   "slug": "glia"
+  },
+  {
+   "company": "Grab",
+   "ats": "smartrecruiters",
+   "slug": "grab"
+  },
+  {
+   "company": "Gupy",
+   "ats": "smartrecruiters",
+   "slug": "gupy"
+  },
+  {
+   "company": "Healx",
+   "ats": "lever",
+   "slug": "healx"
+  },
+  {
+   "company": "Holvi",
+   "ats": "teamtailor",
+   "slug": "holvi"
+  },
+  {
+   "company": "Huuuge Games",
+   "ats": "recruitee",
+   "slug": "huuuge"
+  },
+  {
+   "company": "Intercom",
+   "ats": "greenhouse",
+   "slug": "intercom"
+  },
+  {
+   "company": "ixigo",
+   "ats": "smartrecruiters",
+   "slug": "ixigo"
+  },
+  {
+   "company": "Juro",
+   "ats": "ashby",
+   "slug": "juro"
+  },
+  {
+   "company": "Kavak",
+   "ats": "lever",
+   "slug": "kavak"
+  },
+  {
+   "company": "Lindus Health",
+   "ats": "ashby",
+   "slug": "lindus"
+  },
+  {
+   "company": "Lyst",
+   "ats": "smartrecruiters",
+   "slug": "lyst"
+  },
+  {
+   "company": "Mable",
+   "ats": "lever",
+   "slug": "mable"
+  },
+  {
+   "company": "Miro",
+   "ats": "ashby",
+   "slug": "miro"
+  },
+  {
+   "company": "Nmbrs",
+   "ats": "recruitee",
+   "slug": "nmbrs"
+  },
+  {
+   "company": "Ogury",
+   "ats": "ashby",
+   "slug": "ogury"
+  },
+  {
+   "company": "Omio",
+   "ats": "smartrecruiters",
+   "slug": "omio"
+  },
+  {
+   "company": "Owkin",
+   "ats": "ashby",
+   "slug": "owkin"
+  },
+  {
+   "company": "Oxa",
+   "ats": "ashby",
+   "slug": "oxa"
+  },
+  {
+   "company": "Ozow",
+   "ats": "ashby",
+   "slug": "ozow"
+  },
+  {
+   "company": "Pocket FM",
+   "ats": "lever",
+   "slug": "pocketfm"
+  },
+  {
+   "company": "Rebtel",
+   "ats": "teamtailor",
+   "slug": "rebtel"
+  },
+  {
+   "company": "SEEK",
+   "ats": "smartrecruiters",
+   "slug": "seek"
+  },
+  {
+   "company": "SEON",
+   "ats": "ashby",
+   "slug": "seon"
+  },
+  {
+   "company": "SIXT",
+   "ats": "smartrecruiters",
+   "slug": "sixt"
+  },
+  {
+   "company": "Sweep",
+   "ats": "teamtailor",
+   "slug": "sweep"
+  },
+  {
+   "company": "Swile",
+   "ats": "lever",
+   "slug": "swile"
+  },
+  {
+   "company": "Tala",
+   "ats": "lever",
+   "slug": "tala"
+  },
+  {
+   "company": "Thndr",
+   "ats": "ashby",
+   "slug": "thndr"
+  },
+  {
+   "company": "Toku",
+   "ats": "ashby",
+   "slug": "toku"
+  },
+  {
+   "company": "Verto",
+   "ats": "ashby",
+   "slug": "verto"
+  },
+  {
+   "company": "Wakam",
+   "ats": "teamtailor",
+   "slug": "wakam"
+  },
+  {
+   "company": "Zego",
+   "ats": "ashby",
+   "slug": "zego"
+  },
+  {
+   "company": "Ziina",
+   "ats": "ashby",
+   "slug": "ziina"
+  },
+  {
+   "company": "Zilch",
+   "ats": "ashby",
+   "slug": "zilch"
+  },
+  {
+   "company": "ZOE",
+   "ats": "ashby",
+   "slug": "zoe"
+  },
+  {
+   "company": "Zowie",
+   "ats": "ashby",
+   "slug": "zowie"
+  },
+  {
+   "company": "Clark",
+   "ats": "personio",
+   "slug": "clark"
+  },
+  {
+   "company": "Ottonova",
+   "ats": "personio",
+   "slug": "ottonova",
+   "country": "Germany"
+  },
+  {
+   "company": "Homeday",
+   "ats": "personio",
+   "slug": "homeday"
+  },
+  {
+   "company": "Prewave",
+   "ats": "personio",
+   "slug": "prewave"
+  },
+  {
+   "company": "hokify",
+   "ats": "personio",
+   "slug": "hokify"
+  },
+  {
+   "company": "Finanzguru",
+   "ats": "personio",
+   "slug": "finanzguru",
+   "country": "Germany"
+  },
+  {
+   "company": "Westwing",
+   "ats": "personio",
+   "slug": "westwing"
+  },
+  {
+   "company": "Planet A Foods",
+   "ats": "personio",
+   "slug": "planetafoods"
+  },
+  {
+   "company": "Wingcopter",
+   "ats": "personio",
+   "slug": "wingcopter",
+   "country": "Germany"
+  },
+  {
+   "company": "TWAICE",
+   "ats": "personio",
+   "slug": "twaice"
+  },
+  {
+   "company": "Merantix",
+   "ats": "personio",
+   "slug": "merantix"
+  },
+  {
+   "company": "Jodel",
+   "ats": "personio",
+   "slug": "jodel"
+  },
+  {
+   "company": "Cloover",
+   "ats": "personio",
+   "slug": "cloover"
+  },
+  {
+   "company": "Tanso",
+   "ats": "personio",
+   "slug": "tanso",
+   "country": "Germany"
+  },
+  {
+   "company": "Ory",
+   "ats": "personio",
+   "slug": "ory"
+  },
+  {
+   "company": "Getquin",
+   "ats": "personio",
+   "slug": "getquin"
+  },
+  {
+   "company": "Cargoboard",
+   "ats": "personio",
+   "slug": "cargoboard",
+   "country": "Germany"
+  },
+  {
+   "company": "JOIN",
+   "ats": "personio",
+   "slug": "join",
+   "country": "Germany"
+  },
+  {
+   "company": "Ratepay",
+   "ats": "personio",
+   "slug": "ratepay",
+   "country": "Germany"
+  },
+  {
+   "company": "Ohpen",
+   "ats": "personio",
+   "slug": "ohpen"
+  },
+  {
+   "company": "Salv",
+   "ats": "personio",
+   "slug": "salv"
+  },
+  {
+   "company": "Quantum Motion",
+   "ats": "personio",
+   "slug": "quantummotion"
+  },
+  {
+   "company": "Drive Consulting",
+   "ats": "personio",
+   "slug": "drive-consulting"
+  },
+  {
+   "company": "MONTANA Group",
+   "ats": "personio",
+   "slug": "montana"
+  },
+  {
+   "company": "Ambior",
+   "ats": "personio",
+   "slug": "ambior-gmbh"
+  },
+  {
+   "company": "Munich Security Conference",
+   "ats": "personio",
+   "slug": "munich-security-conference-1"
+  },
+  {
+   "company": "DGF",
+   "ats": "personio",
+   "slug": "dgf"
+  },
+  {
+   "company": "Circus",
+   "ats": "personio",
+   "slug": "circus"
+  },
+  {
+   "company": "undconsorten",
+   "ats": "personio",
+   "slug": "undconsorten"
+  },
+  {
+   "company": "Zaha Hadid Architects",
+   "ats": "personio",
+   "slug": "zha"
+  },
+  {
+   "company": "ECIJA",
+   "ats": "personio",
+   "slug": "ecija"
+  },
+  {
+   "company": "Intigriti",
+   "ats": "personio",
+   "slug": "intigriti"
+  },
+  {
+   "company": "KatKin",
+   "ats": "personio",
+   "slug": "katkin"
+  },
+  {
+   "company": "Lakestar",
+   "ats": "personio",
+   "slug": "lakestar"
+  },
+  {
+   "company": "Euro-Funding",
+   "ats": "personio",
+   "slug": "eurofunding",
+   "country": "Spain"
+  },
+  {
+   "company": "F24",
+   "ats": "personio",
+   "slug": "f24"
+  },
+  {
+   "company": "Spectral",
+   "ats": "personio",
+   "slug": "spectral"
+  },
+  {
+   "company": "Ufenau Capital Partners",
+   "ats": "personio",
+   "slug": "ufenau-capital-partners"
+  },
+  {
+   "company": "Grupo Diusframi",
+   "ats": "personio",
+   "slug": "diusframi",
+   "country": "Spain"
+  },
+  {
+   "company": "Breuer Nachrichtentechnik",
+   "ats": "personio",
+   "slug": "breuer-nachrichtentechnik-gmbh",
+   "country": "Germany"
+  },
+  {
+   "company": "GETEC",
+   "ats": "personio",
+   "slug": "getec-holding",
+   "country": "Germany"
+  },
+  {
+   "company": "Avelion Group",
+   "ats": "personio",
+   "slug": "avelion-group"
+  },
+  {
+   "company": "RENEWA",
+   "ats": "personio",
+   "slug": "renewa",
+   "country": "Germany"
+  },
+  {
+   "company": "Data Center Group",
+   "ats": "personio",
+   "slug": "dc-datacenter-group-gmbh",
+   "country": "Germany"
+  },
+  {
+   "company": "IT-HAUS",
+   "ats": "personio",
+   "slug": "it-haus-gmbh",
+   "country": "Germany"
+  },
+  {
+   "company": "zollsoft",
+   "ats": "personio",
+   "slug": "zollsoft",
+   "country": "Germany"
+  },
+  {
+   "company": "Public Cloud Group",
+   "ats": "personio",
+   "slug": "publiccloudgroup"
+  },
+  {
+   "company": "honeysales",
+   "ats": "personio",
+   "slug": "honeysales-gmbh",
+   "country": "Germany"
+  },
+  {
+   "company": "koppla",
+   "ats": "personio",
+   "slug": "koppla"
+  },
+  {
+   "company": "casavi",
+   "ats": "personio",
+   "slug": "casavi"
+  },
+  {
+   "company": "Mercanis",
+   "ats": "personio",
+   "slug": "mercanis"
+  },
+  {
+   "company": "GlassDollar",
+   "ats": "personio",
+   "slug": "glassdollar"
+  },
+  {
+   "company": "vysion consulting",
+   "ats": "personio",
+   "slug": "vysion-consulting-gmbh"
+  },
+  {
+   "company": "Österreichisches Rotes Kreuz",
+   "ats": "personio",
+   "slug": "oesterreichisches-rotes-kreuz",
+   "country": "Austria"
+  },
+  {
+   "company": "corplife",
+   "ats": "personio",
+   "slug": "corplife"
+  },
+  {
+   "company": "Falstaff",
+   "ats": "personio",
+   "slug": "falstaff"
+  },
+  {
+   "company": "AIYA Europe",
+   "ats": "personio",
+   "slug": "aiya-europe"
+  },
+  {
+   "company": "RECUP",
+   "ats": "personio",
+   "slug": "recup"
+  },
+  {
+   "company": "Connex.cc",
+   "ats": "personio",
+   "slug": "xrxes-cc"
+  },
+  {
+   "company": "HELLO! & HOLA",
+   "ats": "personio",
+   "slug": "hellohola"
+  },
+  {
+   "company": "XTB España",
+   "ats": "personio",
+   "slug": "xtb-espana"
+  },
+  {
+   "company": "STEMDO",
+   "ats": "personio",
+   "slug": "stemdo"
+  },
+  {
+   "company": "Soltec",
+   "ats": "personio",
+   "slug": "soltec"
+  },
+  {
+   "company": "Redalpine",
+   "ats": "personio",
+   "slug": "redalpine"
+  },
+  {
+   "company": "Electrogenos",
+   "ats": "personio",
+   "slug": "electrogenos"
+  },
+  {
+   "company": "xpate",
+   "ats": "personio",
+   "slug": "xpate"
+  },
+  {
+   "company": "D/DOCK",
+   "ats": "personio",
+   "slug": "ddock"
+  },
+  {
+   "company": "MD7",
+   "ats": "personio",
+   "slug": "md7-international-communications"
+  },
+  {
+   "company": "Motivaction",
+   "ats": "personio",
+   "slug": "motivaction",
+   "country": "Netherlands"
+  },
+  {
+   "company": "bluumy labs",
+   "ats": "personio",
+   "slug": "bluumy-labs"
+  },
+  {
+   "company": "Twelve",
+   "ats": "personio",
+   "slug": "twelve",
+   "country": "Netherlands"
+  },
+  {
+   "company": "Everphone",
+   "ats": "personio",
+   "slug": "everphone",
+   "country": "Germany"
+  },
+  {
+   "company": "Exnaton",
+   "ats": "personio",
+   "slug": "exnaton-ag"
+  },
+  {
+   "company": "Zopa",
+   "ats": "lever",
+   "slug": "zopa"
+  },
+  {
+   "company": "Griffin",
+   "ats": "ashby",
+   "slug": "griffin"
+  },
+  {
+   "company": "Shawbrook",
+   "ats": "smartrecruiters",
+   "slug": "shawbrook"
+  },
+  {
+   "company": "Evelyn Partners",
+   "ats": "smartrecruiters",
+   "slug": "evelynpartners"
+  },
+  {
+   "company": "Howden Netherlands",
+   "ats": "recruitee",
+   "slug": "howden"
+  },
+  {
+   "company": "Artificial Labs",
+   "ats": "ashby",
+   "slug": "artificial"
+  },
+  {
+   "company": "Inshur",
+   "ats": "ashby",
+   "slug": "inshur"
+  },
+  {
+   "company": "Policy Expert",
+   "ats": "greenhouse",
+   "slug": "policyexpert"
+  },
+  {
+   "company": "Dunnhumby",
+   "ats": "greenhouse",
+   "slug": "dunnhumby"
+  },
+  {
+   "company": "Mintel",
+   "ats": "greenhouse",
+   "slug": "mintel"
+  },
+  {
+   "company": "Argus Media",
+   "ats": "teamtailor",
+   "slug": "argusmedia"
+  },
+  {
+   "company": "Baringa",
+   "ats": "greenhouse",
+   "slug": "baringa"
+  },
+  {
+   "company": "Capco",
+   "ats": "greenhouse",
+   "slug": "capco"
+  },
+  {
+   "company": "Kubrick Group",
+   "ats": "teamtailor",
+   "slug": "kubrickgroup"
+  },
+  {
+   "company": "Sparta Global",
+   "ats": "ashby",
+   "slug": "sparta-global"
+  },
+  {
+   "company": "mthree",
+   "ats": "greenhouse",
+   "slug": "mthree"
+  },
+  {
+   "company": "Equal Experts",
+   "ats": "greenhouse",
+   "slug": "equalexperts"
+  },
+  {
+   "company": "Cazoo",
+   "ats": "teamtailor",
+   "slug": "cazoo"
+  },
+  {
+   "company": "Auto Trader",
+   "ats": "greenhouse",
+   "slug": "autotrader"
+  },
+  {
+   "company": "The Hut Group",
+   "ats": "greenhouse",
+   "slug": "thehutgroup"
+  },
+  {
+   "company": "Abel & Cole",
+   "ats": "breezy",
+   "slug": "abel-cole"
+  },
+  {
+   "company": "Huel",
+   "ats": "teamtailor",
+   "slug": "huel"
+  },
+  {
+   "company": "Loveholidays",
+   "ats": "ashby",
+   "slug": "loveholidays"
+  },
+  {
+   "company": "On the Beach",
+   "ats": "teamtailor",
+   "slug": "onthebeach"
+  },
+  {
+   "company": "Busuu",
+   "ats": "teamtailor",
+   "slug": "busuu"
+  },
+  {
+   "company": "Atom Learning",
+   "ats": "teamtailor",
+   "slug": "atomlearning"
+  },
+  {
+   "company": "Corndel",
+   "ats": "teamtailor",
+   "slug": "corndel"
+  },
+  {
+   "company": "Decoded",
+   "ats": "recruitee",
+   "slug": "decoded"
+  },
+  {
+   "company": "Code First Girls",
+   "ats": "teamtailor",
+   "slug": "codefirstgirls"
+  },
+  {
+   "company": "General Assembly",
+   "ats": "greenhouse",
+   "slug": "generalassembly"
+  },
+  {
+   "company": "OVO Energy",
+   "ats": "greenhouse",
+   "slug": "ovoenergy"
+  },
+  {
+   "company": "Modo Energy",
+   "ats": "greenhouse",
+   "slug": "modoenergy"
+  },
+  {
+   "company": "Sylvera",
+   "ats": "ashby",
+   "slug": "sylvera"
+  },
+  {
+   "company": "Genomics England",
+   "ats": "smartrecruiters",
+   "slug": "genomicsengland"
+  },
+  {
+   "company": "Cambridge Cognition",
+   "ats": "teamtailor",
+   "slug": "cambridgecognition"
+  },
+  {
+   "company": "Snyk",
+   "ats": "ashby",
+   "slug": "snyk"
+  },
+  {
+   "company": "Satalia",
+   "ats": "teamtailor",
+   "slug": "satalia"
+  },
+  {
+   "company": "Speechmatics",
+   "ats": "greenhouse",
+   "slug": "speechmatics"
+  },
+  {
+   "company": "Permutive",
+   "ats": "ashby",
+   "slug": "permutive"
+  },
+  {
+   "company": "Beauhurst",
+   "ats": "greenhouse",
+   "slug": "beauhurst"
+  },
+  {
+   "company": "Cision",
+   "ats": "greenhouse",
+   "slug": "cision"
+  },
+  {
+   "company": "HiBob",
+   "ats": "smartrecruiters",
+   "slug": "hibob"
+  },
+  {
+   "company": "Reward Gateway",
+   "ats": "smartrecruiters",
+   "slug": "rewardgateway"
+  },
+  {
+   "company": "Community Fibre",
+   "ats": "teamtailor",
+   "slug": "communityfibre"
+  },
+  {
+   "company": "Checkatrade",
+   "ats": "ashby",
+   "slug": "checkatrade"
+  },
+  {
+   "company": "Rated People",
+   "ats": "smartrecruiters",
+   "slug": "ratedpeople"
+  },
+  {
+   "company": "Pleo",
+   "ats": "ashby",
+   "slug": "pleo"
+  },
+  {
+   "company": "AccountsIQ",
+   "ats": "greenhouse",
+   "slug": "accountsiq"
+  },
+  {
+   "company": "Globalization Partners",
+   "ats": "greenhouse",
+   "slug": "globalizationpartners"
+  },
+  {
+   "company": "Version 1",
+   "ats": "smartrecruiters",
+   "slug": "version1"
+  },
+  {
+   "company": "Zartis",
+   "ats": "lever",
+   "slug": "zartis"
+  },
+  {
+   "company": "Nory",
+   "ats": "ashby",
+   "slug": "nory"
+  },
+  {
+   "company": "Plenti",
+   "ats": "lever",
+   "slug": "plenti"
+  },
+  {
+   "company": "MoneyMe",
+   "ats": "teamtailor",
+   "slug": "moneyme"
+  },
+  {
+   "company": "Stake",
+   "ats": "breezy",
+   "slug": "stake"
+  },
+  {
+   "company": "HealthMatch",
+   "ats": "breezy",
+   "slug": "healthmatch"
+  },
+  {
+   "company": "Edrolo",
+   "ats": "breezy",
+   "slug": "edrolo"
+  },
+  {
+   "company": "Seesaw",
+   "ats": "greenhouse",
+   "slug": "seesaw"
+  },
+  {
+   "company": "Navitas",
+   "ats": "smartrecruiters",
+   "slug": "navitas"
+  },
+  {
+   "company": "JetCharge",
+   "ats": "smartrecruiters",
+   "slug": "jetcharge"
+  },
+  {
+   "company": "Nearmap",
+   "ats": "greenhouse",
+   "slug": "nearmap"
+  },
+  {
+   "company": "PropertyMe",
+   "ats": "smartrecruiters",
+   "slug": "propertyme"
+  },
+  {
+   "company": "Weploy",
+   "ats": "greenhouse",
+   "slug": "weploy"
+  },
+  {
+   "company": "Reejig",
+   "ats": "ashby",
+   "slug": "reejig"
+  },
+  {
+   "company": "Redbubble",
+   "ats": "smartrecruiters",
+   "slug": "redbubble"
+  },
+  {
+   "company": "SiteMinder",
+   "ats": "ashby",
+   "slug": "siteminder"
+  },
+  {
+   "company": "Luxury Escapes",
+   "ats": "smartrecruiters",
+   "slug": "luxuryescapes"
+  },
+  {
+   "company": "Alaya Care",
+   "ats": "greenhouse",
+   "slug": "alayacare"
+  },
+  {
+   "company": "InstantScripts",
+   "ats": "smartrecruiters",
+   "slug": "instantscripts"
+  },
+  {
+   "company": "GBST",
+   "ats": "teamtailor",
+   "slug": "gbst"
+  },
+  {
+   "company": "Netwealth",
+   "ats": "ashby",
+   "slug": "netwealth"
+  },
+  {
+   "company": "Versent",
+   "ats": "smartrecruiters",
+   "slug": "versent"
+  },
+  {
+   "company": "Nous Group",
+   "ats": "greenhouse",
+   "slug": "nousgroup"
+  },
+  {
+   "company": "Xero",
+   "ats": "ashby",
+   "slug": "xero"
+  },
+  {
+   "company": "Contact Energy",
+   "ats": "smartrecruiters",
+   "slug": "contactenergy"
+  },
+  {
+   "company": "Electric Kiwi",
+   "ats": "greenhouse",
+   "slug": "electrickiwi"
+  },
+  {
+   "company": "Auror",
+   "ats": "ashby",
+   "slug": "auror"
+  },
+  {
+   "company": "Re-Leased",
+   "ats": "greenhouse",
+   "slug": "released"
+  },
+  {
+   "company": "Figured",
+   "ats": "teamtailor",
+   "slug": "figured"
+  },
+  {
+   "company": "Flare HR",
+   "ats": "smartrecruiters",
+   "slug": "flarehr"
+  },
+  {
+   "company": "Secure Code Warrior",
+   "ats": "lever",
+   "slug": "securecodewarrior"
+  },
+  {
+   "company": "UpGuard",
+   "ats": "ashby",
+   "slug": "upguard"
+  },
+  {
+   "company": "Bugcrowd",
+   "ats": "greenhouse",
+   "slug": "bugcrowd"
+  },
+  {
+   "company": "KredX",
+   "ats": "smartrecruiters",
+   "slug": "kredx"
+  },
+  {
+   "company": "Grip Invest",
+   "ats": "smartrecruiters",
+   "slug": "gripinvest"
+  },
+  {
+   "company": "Refyne",
+   "ats": "smartrecruiters",
+   "slug": "refyne"
+  },
+  {
+   "company": "Statiq",
+   "ats": "smartrecruiters",
+   "slug": "statiq"
+  },
+  {
+   "company": "Box8",
+   "ats": "recruitee",
+   "slug": "box8"
+  },
+  {
+   "company": "Captain Fresh",
+   "ats": "smartrecruiters",
+   "slug": "captainfresh"
+  },
+  {
+   "company": "Headout",
+   "ats": "ashby",
+   "slug": "headout"
+  },
+  {
+   "company": "Lokal",
+   "ats": "smartrecruiters",
+   "slug": "lokal"
+  },
+  {
+   "company": "Zeta",
+   "ats": "lever",
+   "slug": "zeta"
+  },
+  {
+   "company": "Dozee",
+   "ats": "lever",
+   "slug": "dozee"
+  },
+  {
+   "company": "CynLr",
+   "ats": "ashby",
+   "slug": "cynlr"
+  },
+  {
+   "company": "IDinsight",
+   "ats": "ashby",
+   "slug": "idinsight"
+  },
+  {
+   "company": "Barclays",
+   "ats": "workday",
+   "slug": "barclays/wd3/External_Career_Site_Barclays"
+  },
+  {
+   "company": "Lloyds Banking Group",
+   "ats": "workday",
+   "slug": "lbg/wd3/LBG_Careers"
+  },
+  {
+   "company": "LSEG",
+   "ats": "workday",
+   "slug": "lseg/wd3/Careers"
+  },
+  {
+   "company": "LSEG Graduates",
+   "ats": "workday",
+   "slug": "lseg/wd3/Graduate_Careers"
+  },
+  {
+   "company": "Howden",
+   "ats": "workday",
+   "slug": "hyperiongrp/wd3/hyperion_external"
+  },
+  {
+   "company": "Commonwealth Bank",
+   "ats": "workday",
+   "slug": "cba/wd3/CommBank_Careers"
+  },
+  {
+   "company": "nbn",
+   "ats": "workday",
+   "slug": "nbn/wd3/nbncareers"
+  },
+  {
+   "company": "NAB",
+   "ats": "workday",
+   "slug": "nab/wd3/nab_careers"
+  },
+  {
+   "company": "Telstra",
+   "ats": "workday",
+   "slug": "telstra/wd3/Telstra_Careers"
+  },
+  {
+   "company": "Watercare",
+   "ats": "workday",
+   "slug": "watercare/wd105/WEC"
+  },
+  {
+   "company": "PwC Campus",
+   "ats": "workday",
+   "slug": "pwc/wd3/Global_Campus_Careers"
+  },
+  {
+   "company": "AIA",
+   "ats": "workday",
+   "slug": "aia/wd3/External"
+  },
+  {
+   "company": "Genpact",
+   "ats": "workday",
+   "slug": "genpact/wd108/External_Careers"
+  },
+  {
+   "company": "Carelon Global Solutions",
+   "ats": "workday",
+   "slug": "elevancehealth/wd1/carelonglobal_in"
+  },
+  {
+   "company": "Dentsu",
+   "ats": "workday",
+   "slug": "dentsuaegis/wd3/DAN_GLOBAL"
+  },
+  {
+   "company": "Carnall Farrar",
+   "ats": "workable",
+   "slug": "carnallfarrar"
+  },
+  {
+   "company": "Capula Investment Management",
+   "ats": "workable",
+   "slug": "capula-investment-management-ltd"
+  },
+  {
+   "company": "Quick Release",
+   "ats": "workable",
+   "slug": "quickrelease"
+  },
+  {
+   "company": "Grayce",
+   "ats": "workable",
+   "slug": "grayce"
+  },
+  {
+   "company": "Q5 Partners",
+   "ats": "workable",
+   "slug": "q5-partners"
+  },
+  {
+   "company": "interactive investor",
+   "ats": "workable",
+   "slug": "interactive-investor"
+  },
+  {
+   "company": "Civica",
+   "ats": "workable",
+   "slug": "civica-uk-ltd-1"
+  },
+  {
+   "company": "CMSPI",
+   "ats": "workable",
+   "slug": "cmspi"
+  },
+  {
+   "company": "Emerging Travel Group",
+   "ats": "workable",
+   "slug": "emerging-travel-group"
+  },
+  {
+   "company": "Prevail",
+   "ats": "workable",
+   "slug": "prevail"
+  },
+  {
+   "company": "Woozle Research",
+   "ats": "workable",
+   "slug": "woozle-research"
+  },
+  {
+   "company": "FE fundinfo",
+   "ats": "workable",
+   "slug": "fe-fundinfo"
+  },
+  {
+   "company": "Fasanara",
+   "ats": "workable",
+   "slug": "fasanara"
+  },
+  {
+   "company": "Suade",
+   "ats": "workable",
+   "slug": "suade"
+  },
+  {
+   "company": "Updraft",
+   "ats": "workable",
+   "slug": "updraft"
+  },
+  {
+   "company": "Pension Insurance Corporation",
+   "ats": "workable",
+   "slug": "pension-services-corporation-limited"
+  },
+  {
+   "company": "Davy",
+   "ats": "workable",
+   "slug": "davy"
+  },
+  {
+   "company": "Interpath Advisory",
+   "ats": "workable",
+   "slug": "interpath-advisory"
+  },
+  {
+   "company": "Our Future Health",
+   "ats": "workable",
+   "slug": "our-future-health"
+  },
+  {
+   "company": "Moneyfarm",
+   "ats": "workable",
+   "slug": "moneyfarm"
+  },
+  {
+   "company": "Equus Software",
+   "ats": "workable",
+   "slug": "equus-software"
+  },
+  {
+   "company": "CCaventus Asset Management",
+   "ats": "workable",
+   "slug": "arena-investors-lp"
+  },
+  {
+   "company": "Insight Investment",
+   "ats": "workable",
+   "slug": "insight-investment"
+  },
+  {
+   "company": "Castle Trust Bank",
+   "ats": "workable",
+   "slug": "castle-trust"
+  },
+  {
+   "company": "ABM UK",
+   "ats": "workable",
+   "slug": "abm-careers"
+  },
+  {
+   "company": "Trinny London",
+   "ats": "workable",
+   "slug": "trinnylondon"
+  },
+  {
+   "company": "Cledara",
+   "ats": "workable",
+   "slug": "cledara"
+  },
+  {
+   "company": "Cambridge Healthcare Research",
+   "ats": "workable",
+   "slug": "cambridge-healthcare-research"
+  },
+  {
+   "company": "Methods Business and Digital Technology",
+   "ats": "workable",
+   "slug": "methods"
+  },
+  {
+   "company": "Sewell Group",
+   "ats": "workable",
+   "slug": "sewell-group"
+  },
+  {
+   "company": "Baily Garner",
+   "ats": "workable",
+   "slug": "baily-garner"
+  },
+  {
+   "company": "Solirius Consulting",
+   "ats": "workable",
+   "slug": "solirius-consulting-1"
+  },
+  {
+   "company": "Informed Solutions",
+   "ats": "workable",
+   "slug": "informed-solutions"
+  },
+  {
+   "company": "Infotel UK",
+   "ats": "workable",
+   "slug": "infotel-uk"
+  },
+  {
+   "company": "eight&four",
+   "ats": "workable",
+   "slug": "eight-and-four"
+  },
+  {
+   "company": "We Are Social",
+   "ats": "workable",
+   "slug": "we-are-social-1"
+  },
+  {
+   "company": "Starling Bank",
+   "ats": "workable",
+   "slug": "starling-bank"
+  },
+  {
+   "company": "Kroo",
+   "ats": "workable",
+   "slug": "kroo"
+  },
+  {
+   "company": "Yapily",
+   "ats": "workable",
+   "slug": "yapily"
+  },
+  {
+   "company": "Rentokil Initial",
+   "ats": "workable",
+   "slug": "rentokil-initial"
+  },
+  {
+   "company": "Euromonitor",
+   "ats": "workable",
+   "slug": "euromonitor"
+  },
+  {
+   "company": "Egon Zehnder",
+   "ats": "workable",
+   "slug": "ezrecruiting"
+  },
+  {
+   "company": "BizCover",
+   "ats": "workable",
+   "slug": "bizcover-1"
+  },
+  {
+   "company": "Vulcan",
+   "ats": "workable",
+   "slug": "vulcan"
+  },
+  {
+   "company": "Datacom",
+   "ats": "workable",
+   "slug": "datacom1"
+  },
+  {
+   "company": "HSI",
+   "ats": "workable",
+   "slug": "hsi-1"
+  },
+  {
+   "company": "The Missing Link",
+   "ats": "workable",
+   "slug": "the-missing-link"
+  },
+  {
+   "company": "Compass Education",
+   "ats": "workable",
+   "slug": "compass-education"
+  },
+  {
+   "company": "EatClub",
+   "ats": "workable",
+   "slug": "eatclub"
+  },
+  {
+   "company": "Centorrino Technologies",
+   "ats": "workable",
+   "slug": "centorrino-technologies"
+  },
+  {
+   "company": "First Focus",
+   "ats": "workable",
+   "slug": "first-focus"
+  },
+  {
+   "company": "Theta",
+   "ats": "workable",
+   "slug": "theta-systems-ltd"
+  },
+  {
+   "company": "Jasmax",
+   "ats": "workable",
+   "slug": "jasmax-1"
+  },
+  {
+   "company": "Grant Thornton New Zealand",
+   "ats": "workable",
+   "slug": "grant-thornton-new-zealand"
+  },
+  {
+   "company": "Auckland One Rail",
+   "ats": "workable",
+   "slug": "auckland-one-rail"
+  },
+  {
+   "company": "Hind Management",
+   "ats": "workable",
+   "slug": "hindmanagement"
+  },
+  {
+   "company": "Timescapes",
+   "ats": "workable",
+   "slug": "timescapes-co"
+  },
+  {
+   "company": "Orion Health",
+   "ats": "workable",
+   "slug": "orion-health"
+  },
+  {
+   "company": "Acuity Insights",
+   "ats": "workable",
+   "slug": "acuity-insights"
+  },
+  {
+   "company": "Mons Royale",
+   "ats": "workable",
+   "slug": "mons-royale"
+  },
+  {
+   "company": "Infosys Singapore & Australia",
+   "ats": "workable",
+   "slug": "infosys-singaporeand-australia"
+  },
+  {
+   "company": "Seekho",
+   "ats": "workable",
+   "slug": "seekho"
+  },
+  {
+   "company": "PriceLabs",
+   "ats": "workable",
+   "slug": "pricelabs"
+  },
+  {
+   "company": "LRN Corporation",
+   "ats": "workable",
+   "slug": "lrn-corporation"
+  },
+  {
+   "company": "Mindera",
+   "ats": "workable",
+   "slug": "minderacraft"
+  },
+  {
+   "company": "Lakshya Digital",
+   "ats": "workable",
+   "slug": "lakshyadigitalglobal"
+  },
+  {
+   "company": "Hugging Face",
+   "ats": "workable",
+   "slug": "huggingface"
+  },
+  {
+   "company": "EUROPEAN DYNAMICS",
+   "ats": "workable",
+   "slug": "european-dynamics"
+  },
+  {
+   "company": "Stoiximan",
+   "ats": "workable",
+   "slug": "stoiximan"
+  },
+  {
+   "company": "DeepLab",
+   "ats": "workable",
+   "slug": "deeplab"
+  },
+  {
+   "company": "Interweave",
+   "ats": "workable",
+   "slug": "interweave"
+  },
+  {
+   "company": "Ukio",
+   "ats": "workable",
+   "slug": "ukio"
+  },
+  {
+   "company": "Dentons Europe",
+   "ats": "workable",
+   "slug": "dentons-europe"
+  },
+  {
+   "company": "Envalior",
+   "ats": "workable",
+   "slug": "envalior"
+  },
+  {
+   "company": "3E",
+   "ats": "workable",
+   "slug": "3e"
+  },
+  {
+   "company": "Xolo",
+   "ats": "workable",
+   "slug": "xolo-careers"
+  },
+  {
+   "company": "Exotec",
+   "ats": "workable",
+   "slug": "exotec"
+  },
+  {
+   "company": "Blueground",
+   "ats": "workable",
+   "slug": "blueground"
+  },
+  {
+   "company": "Funding Societies",
+   "ats": "workable",
+   "slug": "fundingsocieties"
+  },
+  {
+   "company": "Love, Bonito",
+   "ats": "workable",
+   "slug": "lovebonito"
+  },
+  {
+   "company": "YouTrip",
+   "ats": "workable",
+   "slug": "youtrip"
+  }
+ ]
+}

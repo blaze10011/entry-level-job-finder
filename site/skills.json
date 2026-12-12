@@ -1,0 +1,330 @@
+[
+[
+"SQL",
+"\\bsql\\b"
+],
+[
+"Python",
+"\\bpython\\b"
+],
+[
+"Excel",
+"\\bexcel\\b"
+],
+[
+"Power BI",
+"\\bpower ?bi\\b"
+],
+[
+"Tableau",
+"\\btableau\\b"
+],
+[
+"Looker",
+"\\blooker\\b"
+],
+[
+"Google Analytics",
+"\\bgoogle analytics\\b"
+],
+[
+"Data analysis",
+"\\bdata analy(sis|tics)\\b"
+],
+[
+"Dashboards",
+"\\bdashboards?\\b"
+],
+[
+"Reporting",
+"\\breporting\\b"
+],
+[
+"Statistics",
+"\\bstatistic(s|al)\\b"
+],
+[
+"Machine learning",
+"\\bmachine learning\\b|\\bml\\b"
+],
+[
+"AI / LLMs",
+"\\b(llms?|generative ai|genai|prompt engineering|chatgpt|openai|claude)\\b"
+],
+[
+"dbt",
+"\\bdbt\\b"
+],
+[
+"Snowflake",
+"\\bsnowflake\\b"
+],
+[
+"BigQuery",
+"\\bbigquery\\b"
+],
+[
+"JavaScript",
+"\\bjavascript\\b|\\bjs\\b"
+],
+[
+"TypeScript",
+"\\btypescript\\b"
+],
+[
+"React",
+"\\breact\\b"
+],
+[
+"Node.js",
+"\\bnode\\.?js\\b"
+],
+[
+"Java",
+"\\bjava\\b(?!script)"
+],
+[
+"C#",
+"\\bc#"
+],
+[
+"Go",
+"\\bgolang\\b"
+],
+[
+"AWS",
+"\\baws\\b|amazon web services"
+],
+[
+"Azure",
+"\\bazure\\b"
+],
+[
+"GCP",
+"\\bgcp\\b|google cloud"
+],
+[
+"Docker",
+"\\bdocker\\b"
+],
+[
+"Kubernetes",
+"\\bkubernetes\\b|\\bk8s\\b"
+],
+[
+"Git",
+"\\bgit\\b|\\bgithub\\b"
+],
+[
+"APIs",
+"\\b(rest(ful)? )?apis?\\b"
+],
+[
+"Linux",
+"\\blinux\\b"
+],
+[
+"QA testing",
+"\\b(qa|quality assurance|test cases|regression testing)\\b"
+],
+[
+"Salesforce",
+"\\bsalesforce\\b"
+],
+[
+"HubSpot",
+"\\bhubspot\\b"
+],
+[
+"CRM",
+"\\bcrm\\b"
+],
+[
+"Cold calling",
+"\\bcold[- ]?call"
+],
+[
+"Prospecting",
+"\\bprospect(ing)?\\b"
+],
+[
+"Outbound sales",
+"\\boutbound\\b"
+],
+[
+"Lead generation",
+"\\blead gen(eration)?\\b"
+],
+[
+"Pipeline management",
+"\\bpipeline\\b"
+],
+[
+"Account management",
+"\\baccount management\\b"
+],
+[
+"Negotiation",
+"\\bnegotiat"
+],
+[
+"Outreach / Apollo",
+"\\b(outreach\\.io|apollo|salesloft)\\b"
+],
+[
+"Customer success",
+"\\bcustomer success\\b"
+],
+[
+"Customer support",
+"\\bcustomer (support|service)\\b"
+],
+[
+"Zendesk",
+"\\bzendesk\\b"
+],
+[
+"Intercom",
+"\\bintercom\\b"
+],
+[
+"Onboarding",
+"\\bonboarding\\b"
+],
+[
+"AML",
+"\\baml\\b|anti[- ]money laundering"
+],
+[
+"KYC",
+"\\bkyc\\b|know your customer"
+],
+[
+"Compliance",
+"\\bcompliance\\b"
+],
+[
+"Risk",
+"\\brisk\\b"
+],
+[
+"Fraud",
+"\\bfraud\\b"
+],
+[
+"Audit",
+"\\baudit"
+],
+[
+"Regulatory",
+"\\bregulat(ory|ions?)\\b"
+],
+[
+"Financial analysis",
+"\\bfinancial (analysis|modell?ing)\\b"
+],
+[
+"Accounting",
+"\\baccounting\\b"
+],
+[
+"Bookkeeping",
+"\\bbookkeep"
+],
+[
+"QuickBooks",
+"\\bquickbooks\\b"
+],
+[
+"Reconciliation",
+"\\breconcil"
+],
+[
+"Payments",
+"\\bpayments?\\b"
+],
+[
+"Underwriting",
+"\\bunderwrit"
+],
+[
+"Insurance",
+"\\binsurance\\b"
+],
+[
+"Project management",
+"\\bproject management\\b|\\bproject coordinat"
+],
+[
+"Agile / Scrum",
+"\\bagile\\b|\\bscrum\\b"
+],
+[
+"Jira",
+"\\bjira\\b"
+],
+[
+"Asana",
+"\\basana\\b"
+],
+[
+"Notion",
+"\\bnotion\\b"
+],
+[
+"Process improvement",
+"\\bprocess improvement\\b|\\bprocess optimi[sz]ation\\b"
+],
+[
+"Operations",
+"\\boperations\\b"
+],
+[
+"Stakeholder management",
+"\\bstakeholder"
+],
+[
+"Documentation",
+"\\bdocumentation\\b"
+],
+[
+"Marketing",
+"\\bmarketing\\b"
+],
+[
+"SEO",
+"\\bseo\\b"
+],
+[
+"Content writing",
+"\\bcontent (writing|creation|marketing)\\b|\\bcopywriting\\b"
+],
+[
+"Social media",
+"\\bsocial media\\b"
+],
+[
+"Email marketing",
+"\\bemail marketing\\b|\\bmailchimp\\b|\\bklaviyo\\b"
+],
+[
+"Figma",
+"\\bfigma\\b"
+],
+[
+"Recruiting",
+"\\brecruit(ing|ment)\\b|\\btalent acquisition\\b"
+],
+[
+"Communication",
+"\\bcommunication skills\\b|\\bwritten and verbal\\b"
+],
+[
+"French",
+"\\bfrench\\b|\\bbilingual\\b"
+],
+[
+"Spanish",
+"\\bspanish\\b"
+]
+]

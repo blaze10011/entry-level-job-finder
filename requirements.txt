@@ -1,0 +1,2 @@
+# The server is stdlib-only; certifi supplies an up-to-date certificate bundle for HTTPS calls.
+certifi
