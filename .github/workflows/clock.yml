@@ -1,0 +1,24 @@
+# A second clock for publish.yml: starts it when the list is old. GitHub's scheduler is not fully reliable, so there are two.
+name: Clock
+on:
+  schedule:
+    - cron: "12,42 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          made=$(curl -sf --compressed "https://${R%%/*}.github.io/${R#*/}/jobs.json" | jq -r .generated)
+          hours=$(( ($(date +%s) - $(date -d "$made" +%s)) / 3600 ))
+          busy=$(gh run list -R "$R" -w publish.yml --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length')
+          echo "the list is $hours hours old; runs going on now: $busy"
+          if [ "$hours" -ge 7 ] && [ "$busy" = 0 ]; then gh workflow run publish.yml -R "$R" -f crawl=true; fi
