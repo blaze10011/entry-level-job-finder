@@ -1,8 +1,10 @@
-# Refreshes the job list three times a day and publishes the site on GitHub Pages. Free for a public repository.
+# Refreshes the job list about three times a day and publishes the site on GitHub Pages. Free for a public repository.
+# GitHub sometimes starts a scheduled run late or not at all, so it looks every two hours and refreshes only a list
+# that is over seven hours old. One missed start then costs two hours, not eight.
 name: Publish the site
 on:
   schedule:
-    - cron: "23 2,10,18 * * *"   # UTC. Not on the hour, when GitHub is busiest
+    - cron: "53 */2 * * *"       # UTC. Not on the hour, when GitHub is busiest
   push:
     branches: [main]             # a change to the site goes out with the list already published
   workflow_dispatch:
@@ -22,7 +24,37 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    outputs:
+      go: ${{ steps.age.outputs.go }}
+    steps:
+      - id: age
+        env:
+          EVENT: ${{ github.event_name }}
+          LIST: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name || 'entry-level-job-finder' }}/jobs.json
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, urllib.request
+          go, why = True, "asked for"
+          if os.environ["EVENT"] == "schedule":
+              try:
+                  with urllib.request.urlopen(os.environ["LIST"], timeout=60) as r:
+                      made = datetime.datetime.fromisoformat(json.load(r)["generated"])
+                  hours = (datetime.datetime.now(datetime.timezone.utc) - made).total_seconds() / 3600
+                  go, why = hours >= 7, f"the list is {hours:.1f} hours old"
+              except Exception as e:
+                  why = f"could not read the list ({type(e).__name__})"
+          print("refresh" if go else "nothing to do", "-", why)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"go={'true' if go else 'false'}\n")
+          PY
+
   publish:
+    needs: check
+    if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     environment:
