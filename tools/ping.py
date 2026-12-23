@@ -10,8 +10,11 @@ One call a day is plenty, and the refresh runs two or three times. Sends the sit
 import json
 import os
 import re
+import ssl
 import sys
 import urllib.request
+
+import certifi
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import INDEXNOW   # noqa: E402
@@ -26,5 +29,5 @@ with open(os.path.join(out, "sitemap.xml"), encoding="utf-8") as f:
 site = urls[0].rstrip("/")
 body = {"host": site.split("/")[2], "key": INDEXNOW, "keyLocation": f"{site}/{INDEXNOW}.txt", "urlList": urls}
 req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(), headers={"Content-Type": "application/json; charset=utf-8"})
-with urllib.request.urlopen(req, timeout=30) as r:
+with urllib.request.urlopen(req, timeout=30, context=ssl.create_default_context(cafile=certifi.where())) as r:
     print("told search engines about", len(urls), "pages:", r.status)
