@@ -9,7 +9,7 @@ than three years of experience is shown. The list covers the UK, India, Australi
 
 - **Browse:** [entry-level jobs by country and kind of job](https://blaze10011.github.io/entry-level-job-finder/jobs/)
 - **Private:** the search runs in your browser. Your resume never leaves your device.
-- **Checked:** links are opened before a job is shown, and adverts that look fake, unpaid or like pyramid schemes are left out.
+- **Checked:** most links are opened before a job is shown, and adverts that look fake, unpaid or like pyramid schemes are left out.
 - **Fresh:** the list is refreshed two or three times a day and drops jobs after 30 days.
 - **A tracker** for the jobs you saved or applied to, kept in your browser.
 
