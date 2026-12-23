@@ -77,7 +77,7 @@ COUNTRY_NAMES = {
     "Ghana": ["ghana", "gh"], "Ivory Coast": ["ivory coast", "côte d'ivoire", "cote d'ivoire"],
     "Qatar": ["qatar", "qa"], "Kuwait": ["kuwait", "kw"], "Bahrain": ["bahrain", "bh"], "Jordan": ["jo"],
     "Kazakhstan": ["kazakhstan", "kz"], "Azerbaijan": ["azerbaijan"], "Cambodia": ["cambodia", "kh"],
-    "North Macedonia": ["north macedonia"], "Armenia": ["armenia"], "Algeria": ["algeria"], "Brunei": ["brunei", "brunei darussalam"],
+    "North Macedonia": ["north macedonia"], "Zimbabwe": ["zimbabwe"], "Myanmar": ["myanmar"], "Trinidad and Tobago": ["trinidad and tobago", "trinidad"], "Armenia": ["armenia"], "Algeria": ["algeria"], "Brunei": ["brunei", "brunei darussalam"],
     "Guernsey": ["guernsey"], "Monaco": ["monaco"], "Guadeloupe": ["guadeloupe"], "Martinique": ["martinique"],
     "Bolivia": ["bolivia", "bo"], "Ecuador": ["ecuador", "ec"], "Panama": ["panama"], "Dominican Republic": ["dominican republic"],
 }
@@ -115,14 +115,14 @@ CITIES = {
 _MORE_CITIES = {
     "New Zealand": "(?<!bishop )auckland|wellington(?! place)|christchurch|dunedin|tauranga|queenstown",
     "Australia": "hobart|canberra|darwin|gold coast|geelong|townsville|cairns|rockhampton|wagga wagga",
-    "United Kingdom": "oxford|birmingham|liverpool|sheffield|nottingham|southampton|brighton|warrington|milton keynes|aberdeen|newcastle upon tyne",
-    "United States": "charlotte|cleveland|milwaukee|st\\. louis|la jolla|san diego|orlando|tampa|detroit|cincinnati|indianapolis|las vegas|sacramento|baltimore",
+    "United Kingdom": "oxford|birmingham|motherwell|coventry|leicester|swansea|dundee|liverpool|sheffield|nottingham|southampton|brighton|warrington|milton keynes|aberdeen|newcastle upon tyne",
+    "United States": "charlotte|cleveland|palo alto|sunnyvale|mountain view|santa clara|santa monica|menlo park|milwaukee|st\\. louis|la jolla|san diego|orlando|tampa|detroit|cincinnati|indianapolis|las vegas|sacramento|baltimore",
     "France": "orl[eé]ans|strasbourg|rennes|montpellier|grenoble", "Spain": "gran canaria|mallorca|zaragoza|granada|ibiza|figueres|ribadeo",
     "Germany": "kassel|bielefeld|münster|augsburg", "Austria": "klagenfurt", "Poland": "katowice|[lł][oó]d[zź]|lublin",
     "Croatia": "zagreb", "Serbia": "belgrade", "Slovakia": "bratislava", "Slovenia": "ljubljana", "Cyprus": "nicosia|limassol|larnaca",
     "Ivory Coast": "abidjan", "Israel": "herzliya|jerusalem|haifa", "Italy": "turin|torino|milano|roma|napoli|bologna", "Morocco": "casablanca|rabat",
     "Egypt": "cairo", "Ghana": "accra", "Pakistan": "karachi|lahore|islamabad", "India": "kolkata|ahmedabad|jaipur|kochi|coimbatore", "Vietnam": "ho chi minh|hanoi",
-    "Thailand": "bangkok", "Saudi Arabia": "riyadh|jeddah", "Qatar": "doha", "Uruguay": "montevideo", "Ecuador": "quito|guayaquil",
+    "Zimbabwe": "harare", "Myanmar": "yangon", "Romania": "bukarest|bucure[sș]ti", "Chile": "curic[oó]|la serena|concepci[oó]n, chile", "Brazil": "vit[oó]ria", "Thailand": "bangkok", "Saudi Arabia": "riyadh|jeddah", "Qatar": "doha", "Uruguay": "montevideo", "Ecuador": "quito|guayaquil",
     "North Macedonia": "skopje|bitola|ohrid", "Armenia": "yerevan", "Algeria": "algiers", "Brunei": "bandar seri begawan", "Jersey": "saint helier|st helier", "Guernsey": "saint peter port|st peter port",
 }
 for _c, _p in _MORE_CITIES.items():
@@ -163,6 +163,8 @@ def _countries_in(text, known=()):
     text = re.sub(r"\bnorthern ireland\b", "United Kingdom", text or "", flags=re.I)
     text = re.sub(r"\bnew south wales\b", "Australia", text, flags=re.I)   # not Wales
     text = STREET_RX.sub(" ", text)
+    text = re.sub(r"\b(United)-(States|Kingdom)\b", r"\1 \2", text)   # "Remote-United-States"
+    text = re.sub(r",\s*CRI\b", ", Costa Rica", text)
     low = text.lower()
     if US_STATE_ONLY.match(text.strip()):
         add("United States")
@@ -624,6 +626,7 @@ def f_breezy(e):
 WORKABLE_PAUSE = 6
 WORKABLE_BATCH = 20
 WORKABLE_KEEP_DAYS = 3
+KEEP_HOURS = 48   # an employer whose feed does not answer keeps its last good rows this long; one whose feed is gone (404) does not
 
 FETCH = {"greenhouse": f_greenhouse, "lever": f_lever, "ashby": f_ashby, "smartrecruiters": f_smartrecruiters,
          "workable": f_workable, "recruitee": f_recruitee, "workday": f_workday,
@@ -683,7 +686,7 @@ HARD_SENIOR = re.compile(r"\b(rvp|princ|managing consultant|gesch[aä]ftsf[uü]h
                          r"|physician|psychiatrist|\w*psychologist|(?:mental health|licensed|marriage|family)\b.{0,30}\btherapist|lcsw|lmft|nurse practitioner"
                          r"|dentist|pharmacist|veterinarian|surgeon|optometrist|\w*clinician)\b|\b(?:analyst|security)\W+3$", re.I)
 # Usually asks for more than three years: kept only when the posting itself says it takes less
-SOFT_SENIOR = re.compile(r"\b(midweight|middleweight|intermediate|(?:strategic|enterprise|named|major|key) (?:key )?account executive|founding account executive|counsel|lecturer|"
+SOFT_SENIOR = re.compile(r"\b(midweight|middleweight|intermediate|(?:strategic|enterprise|named|major|key) (?:key )?account executive|founding account executive|mid[- ]?market account executive|account executive\b.{0,20}\bmid[- ]?market|(?:talent|people|people operations|total rewards|insight) partner|counsel|lecturer|"
                          r"(?:control|hr|people|finance|commercial|talent|talent acquisition|enablement|data protection|technology) business partner|subject matter expert|l3)\b", re.I)
 
 
@@ -998,6 +1001,11 @@ def run(days=30, workers=12, employers_path=os.path.join(HERE, "employers.json")
         pending.append(pools[-1].map(paced(k, pause), lanes[k]))
     with ThreadPoolExecutor(workers) as pool:
         results = list(pool.map(one, rest))
+        again = [r[0] for r in results if r[4] and r[1] not in (403, 404, 410, 429)]   # a slip of the network: ask once more
+        if again:
+            time.sleep(5)
+            second = {id(r[0]): r for r in pool.map(one, again)}
+            results = [second.get(id(r[0]), r) for r in results]
     for k, lane, pool in zip(slow, pending, pools):
         got = list(lane)
         pool.shutdown()
@@ -1029,8 +1037,26 @@ def run(days=30, workers=12, employers_path=os.path.join(HERE, "employers.json")
         log(f"Workable: read {sum(not r[4] for r in got)} of {len(all_wk)} employers this time"
             + (", then it blocked us" if any(r[4] == "rate-limited" for r in got) else ""))
 
+    was = {}
+    for j in previous["jobs"]:
+        was.setdefault(j["id"].rsplit(":", 1)[0], []).append(j)
+
+    def last_good(e, st):
+        """The rows an employer had last time, when its feed failed for a reason that will likely pass."""
+        if st in (404, 410) or e.get("ats") == "workable":
+            return []
+        rows = []
+        for j in was.get(f"{e['ats']}:{e['slug'].split('/')[0]}", []):
+            at = j.get("seen") or previous.get("generated")
+            if at and (started - datetime.fromisoformat(at)).total_seconds() <= KEEP_HOURS * 3600 and fresh(j["posted"]) \
+                    and title_ok(j) and not trust.problem(j["company"], j["title"]):
+                rows.append(dict(j, seen=at))
+        return rows
+
     jobs, seen, by_id, failed, raw = [], set(), {}, [], 0
     for e, st, n, kept, err in results:
+        if err:
+            kept = kept or last_good(e, st)
         if err or (not n and st not in (200, None)):
             failed.append(e["company"])
         raw += n

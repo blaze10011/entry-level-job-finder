@@ -69,6 +69,10 @@ def links_ok(jobs, budget=10):
     done, _ = wait(futs, timeout=budget)
     pool.shutdown(wait=False, cancel_futures=True)
     got = {futs[f]: f.result() for f in done if not f.exception()}
+    stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for j in jobs:
+        if got.get(j["url"]) == "ok":
+            j["checked"] = stamp
     return [j for j in jobs if got.get(j["url"]) == "ok"
             or (got.get(j["url"], "unsure") == "unsure" and BOARD_SITES.search(host(j["url"])))]
 

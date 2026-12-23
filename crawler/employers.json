@@ -82,11 +82,6 @@
    "slug": "notion"
   },
   {
-   "company": "KEV Group",
-   "ats": "greenhouse",
-   "slug": "kevgroup"
-  },
-  {
    "company": "KOHO",
    "ats": "ashby",
    "slug": "koho"
@@ -267,11 +262,6 @@
    "slug": "finning/wd3/External"
   },
   {
-   "company": "TELUS International",
-   "ats": "workday",
-   "slug": "telusinternational/wd3/External"
-  },
-  {
    "company": "Financeit",
    "ats": "workable",
    "slug": "financeit"
@@ -280,11 +270,6 @@
    "company": "Nuvei",
    "ats": "workable",
    "slug": "nuvei"
-  },
-  {
-   "company": "BioRender",
-   "ats": "lever",
-   "slug": "biorender"
   },
   {
    "company": "Desjardins",
@@ -430,11 +415,6 @@
    "company": "Loopio",
    "ats": "ashby",
    "slug": "loopio"
-  },
-  {
-   "company": "Marqeta",
-   "ats": "greenhouse",
-   "slug": "marqeta"
   },
   {
    "company": "Plaid",
@@ -785,11 +765,6 @@
    "company": "Collibra",
    "ats": "greenhouse",
    "slug": "collibra"
-  },
-  {
-   "company": "Common Room",
-   "ats": "ashby",
-   "slug": "commonroom"
   },
   {
    "company": "Tines",
@@ -1572,11 +1547,6 @@
    "slug": "middesk"
   },
   {
-   "company": "Payabli",
-   "ats": "ashby",
-   "slug": "payabli"
-  },
-  {
    "company": "Highnote",
    "ats": "greenhouse",
    "slug": "highnote"
@@ -1845,11 +1815,6 @@
    "company": "Canvas Medical",
    "ats": "lever",
    "slug": "canvasmedical"
-  },
-  {
-   "company": "Zus Health",
-   "ats": "lever",
-   "slug": "zushealth"
   },
   {
    "company": "Eight Sleep",
@@ -3287,11 +3252,6 @@
    "slug": "didomi"
   },
   {
-   "company": "Livestorm",
-   "ats": "recruitee",
-   "slug": "livestorm"
-  },
-  {
    "company": "Matera",
    "ats": "recruitee",
    "slug": "matera"
@@ -4352,11 +4312,6 @@
    "slug": "cartrawler"
   },
   {
-   "company": "Equals Money",
-   "ats": "recruitee",
-   "slug": "equalsmoney"
-  },
-  {
    "company": "Hastee",
    "ats": "smartrecruiters",
    "slug": "hastee"
@@ -4625,11 +4580,6 @@
    "company": "Pocket FM",
    "ats": "lever",
    "slug": "pocketfm"
-  },
-  {
-   "company": "Rebtel",
-   "ats": "teamtailor",
-   "slug": "rebtel"
   },
   {
    "company": "SEEK",
@@ -5278,7 +5228,7 @@
   },
   {
    "company": "Speechmatics",
-   "ats": "greenhouse",
+   "ats": "ashby",
    "slug": "speechmatics"
   },
   {

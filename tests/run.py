@@ -63,6 +63,29 @@ check("a board that gives no place", sources._unsaid_loc("", "Join our team in s
 check("an advert that says anywhere", sources._unsaid_loc("", "Work from anywhere, all time zones."), "Worldwide")
 check("company with an ampersand", sources.JB._clean("Windows &amp; Doors"), "Windows & Doors")
 
+# an employer that misses one refresh keeps its jobs; one whose feed is gone does not
+import datetime as _dt         # noqa: E402
+import tempfile                # noqa: E402
+import urllib.error            # noqa: E402
+now = _dt.datetime.now(_dt.timezone.utc)
+row = lambda i, slug: {"id": f"lever:{slug}:{i}", "company": slug, "title": "Data Analyst", "location": "London", "url": "https://jobs.lever.co/x/1", "posted": now.date().isoformat(),
+                       "countries": ["United Kingdom"], "mode": "onsite", "type": "permanent", "minYears": None, "labels": [], "skills": [], "salary": "", "checked": now.isoformat()}
+def _fails(e):
+    raise urllib.error.HTTPError("u", {"gone": 404, "slip": 500}[e["slug"]], "", {}, None)
+with tempfile.NamedTemporaryFile("w", suffix=".json") as f:
+    json.dump({"employers": [{"company": s, "ats": "lever", "slug": s} for s in ("gone", "slip")]}, f); f.flush()
+    real, sleep, crawl.time.sleep = crawl.FETCH["lever"], crawl.time.sleep, lambda s: None
+    crawl.FETCH["lever"] = _fails
+    try:
+        for hours, want in [(5, ["slip"]), (60, [])]:
+            old = {"generated": (now - _dt.timedelta(hours=hours)).isoformat(), "jobs": [row(1, "gone"), row(2, "slip")]}
+            check(f"rows kept {hours} h after the last answer", [j["company"] for j in crawl.run(employers_path=f.name, previous=old)["jobs"]], want)
+    finally:
+        crawl.FETCH["lever"], crawl.time.sleep = real, sleep
+for title, want in [("Mid Market Account Executive", False), ("Talent Partner", False), ("Partner Support Advisor", True)]:
+    r = dict(source="lever:x", job_id="1", company="Acme", title=title, location="London", url="https://x.co/1", posted="", desc="Join our team.", ctry=[], mode="", type="")
+    check(f"unstated years, {title!r}", bool(crawl.build(r, [])), want)
+
 # temporary, whatever the feed says
 for title, want in [("SEO Specialist - Alternance", "temporary"), ("Risk Apprentice - Edinburgh", "temporary"), ("Account Executive, Early Stage - DACH", "permanent"),
                     ("Contract Management Advisor", "permanent"), ("Administrator, Credit Data (Contract)", "temporary")]:
@@ -70,7 +93,7 @@ for title, want in [("SEO Specialist - Alternance", "temporary"), ("Risk Apprent
 
 # where a job is
 for loc, want in [("Texas - Remote", ["United States"]), ("Auckland", ["New Zealand"]), ("Bishop Auckland, England, GB", ["United Kingdom"]), ("DE Celle 604 | Wernerusstr. 29|Celle", ["Germany"]),
-                  ("Armenia / Egypt", ["Armenia", "Egypt"]), ("Remote", ["Not stated"])]:
+                  ("Armenia / Egypt", ["Armenia", "Egypt"]), ("Remote", ["Not stated"]), ("Remote-United-States", ["United States"]), ("Motherwell", ["United Kingdom"]), ("Escazu, CRI", ["Costa Rica"]), ("Bukarest", ["Romania"])]:
     check(f"countries in {loc!r}", crawl.countries_of(loc, (), "IT Engineer"), want)
 check("country from the text", crawl.country_from_text("We offer dental cover and a 401(k) plan."), "United States")
 
