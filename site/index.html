@@ -829,7 +829,7 @@ const NOTES = ['response', 'date', 'recruiter', 'rmsg', 'intel', 'resume', 'cove
 function unmark(id){
   const a = apps[id]; if (!a) return;
   a.status = 'Not Applied'; a.applied = '';
-  if (!NOTES.some(k => a[k])) delete apps[id];
+  if (!a.saved && !NOTES.some(k => a[k])) delete apps[id];   // a job saved before, or with notes, stays saved
 }
 const opt = (list, v) => list.map(x => `<option value="${esc(x)}"${x === v ? ' selected' : ''}>${esc(SLABEL[x] || x || '—')}</option>`).join('');
 function trackFields(a, all = true){
@@ -1503,7 +1503,7 @@ $('widen').addEventListener('click', e => { if (e.target.closest('button')){ sho
 $('hidBtn').addEventListener('click', () => { showHidden = !showHidden; page = 0; rank() });
 function toggleSaved(j){
   const a = apps[j.id];
-  if (!a) ensureApp(j, scoreJob(j));
+  if (!a) ensureApp(j, scoreJob(j)).saved = true;
   else if (a.status === 'Not Applied' && !NOTES.some(k => a[k])) delete apps[j.id];
   else { toast(`You have notes on this job. Remove it in Applications.`, [['Open Applications', 'y', () => show(true)]], 6000); return }
   store.set('rcj.apps', apps); rank(); renderApps();

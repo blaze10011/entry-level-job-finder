@@ -130,7 +130,9 @@ def merge(out, board_jobs, previous, now):
 def read_previous(where, fallback):
     if where:
         try:
-            req = urllib.request.Request(where, headers={"User-Agent": "EntryLevelJobFinder", "Cache-Control": "no-cache"})
+            # the host keeps copies for ten minutes; a new address each time gets the list as it is now
+            fresh = f"{where}{'&' if '?' in where else '?'}t={int(datetime.now(timezone.utc).timestamp())}"
+            req = urllib.request.Request(fresh, headers={"User-Agent": "EntryLevelJobFinder", "Cache-Control": "no-cache"})
             with urllib.request.urlopen(req, timeout=60, context=W._CTX) as r:
                 return json.loads(r.read())
         except Exception as e:
