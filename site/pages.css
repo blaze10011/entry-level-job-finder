@@ -36,3 +36,10 @@ td:not(:first-child),th:not(:first-child){font-variant-numeric:tabular-nums}
 footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--mute)}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
 footer a{color:inherit;min-height:32px;display:inline-flex;align-items:center}
+/* pages by kind of job and country (tools/landing.py) */
+main .wide>*{max-width:none}main .wide>p,main .wide>ul:not(.cols){max-width:72ch}
+.crumbs{margin:0 0 18px}.nw{white-space:nowrap}
+main a.back{color:var(--btn-ink)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:0 16px}.tw table{margin:0;min-width:640px}.tw tr:last-child td{border-bottom:0}.tw td:first-child{min-width:260px}.tw td a{font-weight:600}
+.cols{list-style:none;padding:0;columns:3 220px}.cols li{break-inside:avoid;margin:0;padding:5px 0}
+@media(max-width:640px){.tw{border:0;background:none;padding:0}.tw table{min-width:0}.tw thead{display:none}.tw tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.tw td{display:inline;border:0;padding:0 10px 0 0;font-size:14px}.tw td:first-child{display:block;font-size:16px;min-width:0;padding-bottom:4px}.tw td:not(:first-child){color:var(--mute)}}

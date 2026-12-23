@@ -76,8 +76,9 @@ jobs:
       - name: Build
         env:
           BASE: ${{ steps.pages.outputs.base_path }}
+          SITE: ${{ steps.pages.outputs.base_url }}
           REPO: ${{ github.repository }}
-        run: python tools/build.py --out _site --base "$BASE/" --repo "$REPO"
+        run: python tools/build.py --out _site --base "$BASE/" --repo "$REPO" --site "$SITE"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
@@ -89,3 +90,7 @@ jobs:
       - id: second
         if: steps.first.outcome == 'failure'
         uses: actions/deploy-pages@v5
+      - name: Tell search engines
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python tools/ping.py _site

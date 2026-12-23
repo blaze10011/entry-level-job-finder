@@ -113,6 +113,22 @@ check("a search has at most 6 roles", len(s["roles"]) <= 6, True)
 check("unknown job types are dropped", s["types"], ["permanent"])
 check("every source in the page's content rules", "default-src 'self'" in app.SECURITY["Content-Security-Policy"], True)
 
+# the pages search engines read
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import landing  # noqa: E402
+def _job(i, title="Data Analyst", **more):
+    return dict({"id": f"lever:a:{i}", "company": f"Firm {i} <b>", "title": f"{title} {i}", "location": "London, England, GB", "url": "https://x.co/1", "posted": "2026-12-01", "countries": ["United Kingdom"],
+                 "mode": "remote", "type": "permanent", "minYears": None, "labels": [], "skills": ["SQL", "Recruiting"]}, **more)
+data = {"generated": "2026-12-24T00:00:00+00:00", "jobs": [_job(i) for i in range(6)] + [_job(9, "Board Data Analyst", source="Remote OK"), _job(8, "German Data Analyst", labels=["German-language posting"])]}
+pages, listed = landing.make(data, ('<title>x</title><meta name="description" content="x"></head>', "<footer>"), "https://s.co")
+uk = pages["data-analyst-united-kingdom.html"]
+check("a page with enough jobs is offered to search engines", ("data-analyst-united-kingdom.html" in listed, "noindex" in uk), (True, False))
+check("a page with none is not", ("sales-india.html" in listed, "noindex" in pages["sales-india.html"]), (False, True))
+check("job boards' adverts and other languages stay out", ("Board Data" in uk, "German Data" in uk, "6 jobs that do not ask" in uk), (False, False, True))
+check("adverts cannot add their own HTML", "Firm 1 <b>" in uk, False)
+check("no markup for Google's job search", "JobPosting" in uk, False)
+check("boilerplate is not called a skill", ("SQL (6 of 6)" in uk, "Recruiting" in uk), (True, False))
+
 # the job list itself
 with open(os.path.join(ROOT, "site", "jobs.json")) as f:
     jobs = json.load(f)["jobs"]
